@@ -1,3853 +1,5 @@
 [
   {
-    "date": "2026-12-03T18:30:00",
-    "season": "E2026",
-    "game_code": 142,
-    "match": "Valencia Basket @ Anadolu Efes Istanbul",
-    "home_team": "Anadolu Efes Istanbul",
-    "away_team": "Valencia Basket",
-    "home_tv_code": "EFS",
-    "away_tv_code": "VBC",
-    "home_form": {
-      "avg_scored": 91.2,
-      "avg_allowed": 86.6,
-      "n_games": 5,
-      "scored_list": [
-        90.0,
-        103.0,
-        75.0,
-        107.0,
-        81.0
-      ],
-      "allowed_list": [
-        95.0,
-        91.0,
-        80.0,
-        81.0,
-        86.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 87.4,
-      "avg_allowed": 79.4,
-      "n_games": 5,
-      "scored_list": [
-        84.0,
-        102.0,
-        76.0,
-        92.0,
-        83.0
-      ],
-      "allowed_list": [
-        73.0,
-        87.0,
-        64.0,
-        87.0,
-        86.0
-      ]
-    },
-    "home_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 12.4,
-        "n_games": 2,
-        "recent_values": [
-          14.0,
-          15.0
-        ],
-        "stat_key": "points",
-        "name": "FERNANDO, BRUNO",
-        "player_code": "013667"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 6.4,
-        "n_games": 2,
-        "recent_values": [
-          10.0,
-          10.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "FERNANDO, BRUNO",
-        "player_code": "013667"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.0,
-        "n_games": 2,
-        "recent_values": [
-          3.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "FERNANDO, BRUNO",
-        "player_code": "013667"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.4,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          22.0,
-          8.0,
-          20.0,
-          16.0
-        ],
-        "stat_key": "points",
-        "name": "LOYD, JORDAN",
-        "player_code": "009754"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.9,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          5.0,
-          6.0,
-          4.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "LOYD, JORDAN",
-        "player_code": "009754"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.0,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          0.0,
-          1.0,
-          2.0,
-          2.0
-        ],
-        "stat_key": "assistances",
-        "name": "LOYD, JORDAN",
-        "player_code": "009754"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.5,
-        "n_games": 5,
-        "recent_values": [
-          20.0,
-          20.0,
-          9.0,
-          4.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "MALCOLM, COLLIN",
-        "player_code": "012609"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.0,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          5.0,
-          3.0,
-          3.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MALCOLM, COLLIN",
-        "player_code": "012609"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.2,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          1.0,
-          2.0,
-          3.0,
-          2.0
-        ],
-        "stat_key": "assistances",
-        "name": "MALCOLM, COLLIN",
-        "player_code": "012609"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.5,
-        "n_games": 5,
-        "recent_values": [
-          33.0,
-          9.0,
-          5.0,
-          15.0,
-          2.0
-        ],
-        "stat_key": "points",
-        "name": "PAYNE, CAMERON",
-        "player_code": "014213"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.1,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          0.0,
-          1.0,
-          2.0,
-          0.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "PAYNE, CAMERON",
-        "player_code": "014213"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.8,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          8.0,
-          6.0,
-          8.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "PAYNE, CAMERON",
-        "player_code": "014213"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 12.5,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          11.0,
-          20.0,
-          20.0,
-          9.0
-        ],
-        "stat_key": "points",
-        "name": "STRAZEL, MATTHEW",
-        "player_code": "008099"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.7,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          2.0,
-          2.0,
-          1.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "STRAZEL, MATTHEW",
-        "player_code": "008099"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.3,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          8.0,
-          5.0,
-          6.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "STRAZEL, MATTHEW",
-        "player_code": "008099"
-      }
-    ],
-    "away_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.8,
-        "n_games": 5,
-        "recent_values": [
-          15.0,
-          14.0,
-          12.0,
-          20.0,
-          15.0
-        ],
-        "stat_key": "points",
-        "name": "SHORTS, TJ",
-        "player_code": "012608"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.8,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          1.0,
-          6.0,
-          1.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "SHORTS, TJ",
-        "player_code": "012608"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 5.0,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          10.0,
-          2.0,
-          8.0,
-          7.0
-        ],
-        "stat_key": "assistances",
-        "name": "SHORTS, TJ",
-        "player_code": "012608"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 12.8,
-        "n_games": 5,
-        "recent_values": [
-          16.0,
-          14.0,
-          15.0,
-          12.0,
-          14.0
-        ],
-        "stat_key": "points",
-        "name": "BROOKS, ARMONI",
-        "player_code": "013384"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.2,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          1.0,
-          2.0,
-          5.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BROOKS, ARMONI",
-        "player_code": "013384"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.6,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          2.0,
-          0.0,
-          2.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "BROOKS, ARMONI",
-        "player_code": "013384"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.9,
-        "n_games": 5,
-        "recent_values": [
-          17.0,
-          7.0,
-          15.0,
-          15.0,
-          5.0
-        ],
-        "stat_key": "points",
-        "name": "TAYLOR, KAMERON",
-        "player_code": "011217"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.1,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          1.0,
-          5.0,
-          5.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "TAYLOR, KAMERON",
-        "player_code": "011217"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.2,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          2.0,
-          1.0,
-          3.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "TAYLOR, KAMERON",
-        "player_code": "011217"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.7,
-        "n_games": 5,
-        "recent_values": [
-          14.0,
-          11.0,
-          0.0,
-          20.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "SAKO, NEAL",
-        "player_code": "010545"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 6.8,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          7.0,
-          11.0,
-          11.0,
-          7.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "SAKO, NEAL",
-        "player_code": "010545"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.7,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          1.0,
-          2.0,
-          0.0,
-          2.0
-        ],
-        "stat_key": "assistances",
-        "name": "SAKO, NEAL",
-        "player_code": "010545"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.3,
-        "n_games": 2,
-        "recent_values": [
-          11.0,
-          8.0
-        ],
-        "stat_key": "points",
-        "name": "MIROTIC, NIKOLA",
-        "player_code": "000796"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.8,
-        "n_games": 2,
-        "recent_values": [
-          4.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MIROTIC, NIKOLA",
-        "player_code": "000796"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.5,
-        "n_games": 2,
-        "recent_values": [
-          0.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "MIROTIC, NIKOLA",
-        "player_code": "000796"
-      }
-    ],
-    "exp_home": 85.2,
-    "exp_away": 85.8,
-    "exp_total": 171.0,
-    "total_std": 12.7
-  },
-  {
-    "date": "2026-12-03T18:45:00",
-    "season": "E2026",
-    "game_code": 144,
-    "match": "Crvena Zvezda Meridianbet Belgrade @ Fenerbahce Tarfin Istanbul",
-    "home_team": "Fenerbahce Tarfin Istanbul",
-    "away_team": "Crvena Zvezda Meridianbet Belgrade",
-    "home_tv_code": "FBT",
-    "away_tv_code": "CZV",
-    "home_form": {
-      "avg_scored": 92.2,
-      "avg_allowed": 82.4,
-      "n_games": 5,
-      "scored_list": [
-        84.0,
-        109.0,
-        115.0,
-        70.0,
-        83.0
-      ],
-      "allowed_list": [
-        65.0,
-        111.0,
-        81.0,
-        78.0,
-        77.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 82.0,
-      "avg_allowed": 92.2,
-      "n_games": 5,
-      "scored_list": [
-        62.0,
-        84.0,
-        77.0,
-        103.0,
-        84.0
-      ],
-      "allowed_list": [
-        57.0,
-        105.0,
-        91.0,
-        100.0,
-        108.0
-      ]
-    },
-    "home_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 14.4,
-        "n_games": 5,
-        "recent_values": [
-          19.0,
-          32.0,
-          11.0,
-          17.0,
-          11.0
-        ],
-        "stat_key": "points",
-        "name": "HORTON TUCKER, TALEN",
-        "player_code": "014124"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.9,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          10.0,
-          0.0,
-          4.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "HORTON TUCKER, TALEN",
-        "player_code": "014124"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.9,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          2.0,
-          4.0,
-          0.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "HORTON TUCKER, TALEN",
-        "player_code": "014124"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.3,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          5.0,
-          25.0,
-          11.0,
-          19.0
-        ],
-        "stat_key": "points",
-        "name": "LARKIN, SHANE",
-        "player_code": "007200"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.7,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          4.0,
-          2.0,
-          4.0,
-          0.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "LARKIN, SHANE",
-        "player_code": "007200"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.2,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          2.0,
-          1.0,
-          1.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "LARKIN, SHANE",
-        "player_code": "007200"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.4,
-        "n_games": 5,
-        "recent_values": [
-          8.0,
-          22.0,
-          7.0,
-          13.0,
-          5.0
-        ],
-        "stat_key": "points",
-        "name": "BALDWIN IV, WADE",
-        "player_code": "009863"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.9,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          1.0,
-          3.0,
-          4.0,
-          6.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BALDWIN IV, WADE",
-        "player_code": "009863"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.4,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          4.0,
-          4.0,
-          4.0,
-          5.0
-        ],
-        "stat_key": "assistances",
-        "name": "BALDWIN IV, WADE",
-        "player_code": "009863"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.8,
-        "n_games": 5,
-        "recent_values": [
-          9.0,
-          11.0,
-          8.0,
-          0.0,
-          26.0
-        ],
-        "stat_key": "points",
-        "name": "SHIELDS, SHAVON",
-        "player_code": "007831"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.5,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          3.0,
-          1.0,
-          2.0,
-          6.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "SHIELDS, SHAVON",
-        "player_code": "007831"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.9,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          4.0,
-          2.0,
-          1.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "SHIELDS, SHAVON",
-        "player_code": "007831"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.8,
-        "n_games": 2,
-        "recent_values": [
-          13.0,
-          4.0
-        ],
-        "stat_key": "points",
-        "name": "KEY, BRAXTON",
-        "player_code": "014168"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.2,
-        "n_games": 2,
-        "recent_values": [
-          5.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "KEY, BRAXTON",
-        "player_code": "014168"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.7,
-        "n_games": 2,
-        "recent_values": [
-          1.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "KEY, BRAXTON",
-        "player_code": "014168"
-      }
-    ],
-    "away_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.8,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          18.0,
-          21.0,
-          31.0,
-          2.0
-        ],
-        "stat_key": "points",
-        "name": "CARTER, TYSON",
-        "player_code": "011305"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.0,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          0.0,
-          0.0,
-          0.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "CARTER, TYSON",
-        "player_code": "011305"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.2,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          3.0,
-          4.0,
-          5.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "CARTER, TYSON",
-        "player_code": "011305"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.8,
-        "n_games": 5,
-        "recent_values": [
-          18.0,
-          12.0,
-          9.0,
-          13.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "NWORA, JORDAN",
-        "player_code": "013363"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 5.6,
-        "n_games": 5,
-        "recent_values": [
-          13.0,
-          4.0,
-          5.0,
-          6.0,
-          7.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "NWORA, JORDAN",
-        "player_code": "013363"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.5,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          1.0,
-          0.0,
-          1.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "NWORA, JORDAN",
-        "player_code": "013363"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.3,
-        "n_games": 4,
-        "recent_values": [
-          4.0,
-          2.0,
-          16.0,
-          17.0
-        ],
-        "stat_key": "points",
-        "name": "BUTLER, JARED",
-        "player_code": "014163"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.0,
-        "n_games": 4,
-        "recent_values": [
-          1.0,
-          2.0,
-          0.0,
-          0.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BUTLER, JARED",
-        "player_code": "014163"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.2,
-        "n_games": 4,
-        "recent_values": [
-          2.0,
-          3.0,
-          6.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "BUTLER, JARED",
-        "player_code": "014163"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.5,
-        "n_games": 3,
-        "recent_values": [
-          2.0,
-          3.0,
-          20.0
-        ],
-        "stat_key": "points",
-        "name": "MONEKE, CHIMA",
-        "player_code": "012201"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.3,
-        "n_games": 3,
-        "recent_values": [
-          7.0,
-          5.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MONEKE, CHIMA",
-        "player_code": "012201"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.1,
-        "n_games": 3,
-        "recent_values": [
-          1.0,
-          3.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "MONEKE, CHIMA",
-        "player_code": "012201"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.1,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          4.0,
-          8.0,
-          11.0,
-          8.0
-        ],
-        "stat_key": "points",
-        "name": "KOLOKO, CHRISTIAN",
-        "player_code": "015396"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 5.0,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          2.0,
-          9.0,
-          7.0,
-          5.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "KOLOKO, CHRISTIAN",
-        "player_code": "015396"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.1,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          2.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "KOLOKO, CHRISTIAN",
-        "player_code": "015396"
-      }
-    ],
-    "exp_home": 94.9,
-    "exp_away": 82.3,
-    "exp_total": 177.2,
-    "total_std": 12.7
-  },
-  {
-    "date": "2026-12-03T19:45:00",
-    "season": "E2026",
-    "game_code": 141,
-    "match": "Armani Olimpia Milan @ Hapoel IBI Tel Aviv",
-    "home_team": "Hapoel IBI Tel Aviv",
-    "away_team": "Armani Olimpia Milan",
-    "home_tv_code": "HTA",
-    "away_tv_code": "MIL",
-    "home_form": {
-      "avg_scored": 84.6,
-      "avg_allowed": 91.2,
-      "n_games": 5,
-      "scored_list": [
-        90.0,
-        73.0,
-        85.0,
-        96.0,
-        79.0
-      ],
-      "allowed_list": [
-        93.0,
-        80.0,
-        82.0,
-        97.0,
-        104.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 84.0,
-      "avg_allowed": 81.6,
-      "n_games": 5,
-      "scored_list": [
-        73.0,
-        83.0,
-        91.0,
-        78.0,
-        95.0
-      ],
-      "allowed_list": [
-        84.0,
-        86.0,
-        77.0,
-        70.0,
-        91.0
-      ]
-    },
-    "home_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 12.9,
-        "n_games": 5,
-        "recent_values": [
-          25.0,
-          12.0,
-          15.0,
-          16.0,
-          9.0
-        ],
-        "stat_key": "points",
-        "name": "BRYANT, ELIJAH",
-        "player_code": "009846"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.1,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          5.0,
-          6.0,
-          4.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BRYANT, ELIJAH",
-        "player_code": "009846"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.1,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          5.0,
-          2.0,
-          3.0,
-          5.0
-        ],
-        "stat_key": "assistances",
-        "name": "BRYANT, ELIJAH",
-        "player_code": "009846"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 12.7,
-        "n_games": 5,
-        "recent_values": [
-          24.0,
-          14.0,
-          14.0,
-          6.0,
-          16.0
-        ],
-        "stat_key": "points",
-        "name": "MICIC, VASILIJE",
-        "player_code": "002580"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.5,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          5.0,
-          2.0,
-          5.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MICIC, VASILIJE",
-        "player_code": "002580"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.0,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          2.0,
-          8.0,
-          6.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "MICIC, VASILIJE",
-        "player_code": "002580"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.0,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          3.0,
-          8.0,
-          28.0,
-          15.0
-        ],
-        "stat_key": "points",
-        "name": "BLAKENEY, ANTONIO",
-        "player_code": "013402"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.5,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          2.0,
-          0.0,
-          0.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BLAKENEY, ANTONIO",
-        "player_code": "013402"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.8,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          0.0,
-          2.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "BLAKENEY, ANTONIO",
-        "player_code": "013402"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.5,
-        "n_games": 5,
-        "recent_values": [
-          11.0,
-          13.0,
-          12.0,
-          8.0,
-          4.0
-        ],
-        "stat_key": "points",
-        "name": "OTURU, DAN",
-        "player_code": "012788"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.1,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          8.0,
-          4.0,
-          2.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "OTURU, DAN",
-        "player_code": "012788"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.6,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          1.0,
-          2.0,
-          2.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "OTURU, DAN",
-        "player_code": "012788"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.4,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          8.0,
-          16.0,
-          8.0,
-          6.0
-        ],
-        "stat_key": "points",
-        "name": "ODIASE, TAI",
-        "player_code": "011823"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.5,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          1.0,
-          4.0,
-          3.0,
-          0.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "ODIASE, TAI",
-        "player_code": "011823"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.2,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          1.0,
-          0.0,
-          1.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "ODIASE, TAI",
-        "player_code": "011823"
-      }
-    ],
-    "away_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.8,
-        "n_games": 4,
-        "recent_values": [
-          16.0,
-          12.0,
-          15.0,
-          19.0
-        ],
-        "stat_key": "points",
-        "name": "BOLMARO, LEANDRO",
-        "player_code": "008985"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.8,
-        "n_games": 4,
-        "recent_values": [
-          5.0,
-          2.0,
-          1.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BOLMARO, LEANDRO",
-        "player_code": "008985"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.6,
-        "n_games": 4,
-        "recent_values": [
-          3.0,
-          2.0,
-          0.0,
-          5.0
-        ],
-        "stat_key": "assistances",
-        "name": "BOLMARO, LEANDRO",
-        "player_code": "008985"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 15.2,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          5.0,
-          10.0,
-          22.0,
-          29.0
-        ],
-        "stat_key": "points",
-        "name": "WRIGHT, MOSES",
-        "player_code": "012878"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 5.9,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          3.0,
-          5.0,
-          11.0,
-          8.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "WRIGHT, MOSES",
-        "player_code": "012878"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.9,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          2.0,
-          1.0,
-          2.0,
-          2.0
-        ],
-        "stat_key": "assistances",
-        "name": "WRIGHT, MOSES",
-        "player_code": "012878"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.9,
-        "n_games": 5,
-        "recent_values": [
-          9.0,
-          20.0,
-          5.0,
-          16.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "GUDURIC, MARKO",
-        "player_code": "004004"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.8,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          4.0,
-          3.0,
-          1.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "GUDURIC, MARKO",
-        "player_code": "004004"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.7,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          2.0,
-          2.0,
-          4.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "GUDURIC, MARKO",
-        "player_code": "004004"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.4,
-        "n_games": 5,
-        "recent_values": [
-          9.0,
-          10.0,
-          3.0,
-          0.0,
-          17.0
-        ],
-        "stat_key": "points",
-        "name": "COLE, RJ",
-        "player_code": "013929"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.9,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          1.0,
-          3.0,
-          0.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "COLE, RJ",
-        "player_code": "013929"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.9,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          1.0,
-          4.0,
-          2.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "COLE, RJ",
-        "player_code": "013929"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 8.8,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          8.0,
-          12.0,
-          4.0,
-          9.0
-        ],
-        "stat_key": "points",
-        "name": "THOMPSON, DARIUS",
-        "player_code": "011078"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.6,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          3.0,
-          1.0,
-          1.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "THOMPSON, DARIUS",
-        "player_code": "011078"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.6,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          4.0,
-          8.0,
-          1.0,
-          6.0
-        ],
-        "stat_key": "assistances",
-        "name": "THOMPSON, DARIUS",
-        "player_code": "011078"
-      }
-    ],
-    "exp_home": 82.3,
-    "exp_away": 90.4,
-    "exp_total": 172.7,
-    "total_std": 12.7
-  },
-  {
-    "date": "2026-12-03T20:00:00",
-    "season": "E2026",
-    "game_code": 143,
-    "match": "Paris Basketball @ FC Bayern Munich",
-    "home_team": "FC Bayern Munich",
-    "away_team": "Paris Basketball",
-    "home_tv_code": "BAY",
-    "away_tv_code": "PBB",
-    "home_form": {
-      "avg_scored": 95.8,
-      "avg_allowed": 96.4,
-      "n_games": 5,
-      "scored_list": [
-        99.0,
-        87.0,
-        114.0,
-        100.0,
-        79.0
-      ],
-      "allowed_list": [
-        95.0,
-        102.0,
-        117.0,
-        81.0,
-        87.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 96.0,
-      "avg_allowed": 91.4,
-      "n_games": 5,
-      "scored_list": [
-        95.0,
-        111.0,
-        89.0,
-        97.0,
-        88.0
-      ],
-      "allowed_list": [
-        90.0,
-        109.0,
-        86.0,
-        96.0,
-        76.0
-      ]
-    },
-    "home_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 15.4,
-        "n_games": 4,
-        "recent_values": [
-          13.0,
-          27.0,
-          23.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "WASHINGTON, DUANE",
-        "player_code": "013370"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.0,
-        "n_games": 4,
-        "recent_values": [
-          4.0,
-          2.0,
-          7.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "WASHINGTON, DUANE",
-        "player_code": "013370"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.9,
-        "n_games": 4,
-        "recent_values": [
-          2.0,
-          4.0,
-          2.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "WASHINGTON, DUANE",
-        "player_code": "013370"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.1,
-        "n_games": 5,
-        "recent_values": [
-          13.0,
-          6.0,
-          33.0,
-          15.0,
-          7.0
-        ],
-        "stat_key": "points",
-        "name": "THIEMANN, JOHANNES",
-        "player_code": "003958"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.2,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          5.0,
-          3.0,
-          4.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "THIEMANN, JOHANNES",
-        "player_code": "003958"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.2,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          3.0,
-          2.0,
-          2.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "THIEMANN, JOHANNES",
-        "player_code": "003958"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.6,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          22.0,
-          16.0,
-          6.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "OBST, ANDREAS",
-        "player_code": "004508"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.3,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          1.0,
-          2.0,
-          2.0,
-          0.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "OBST, ANDREAS",
-        "player_code": "004508"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.5,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          5.0,
-          4.0,
-          2.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "OBST, ANDREAS",
-        "player_code": "004508"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.1,
-        "n_games": 5,
-        "recent_values": [
-          14.0,
-          2.0,
-          16.0,
-          13.0,
-          10.0
-        ],
-        "stat_key": "points",
-        "name": "JESSUP, JUSTINIAN",
-        "player_code": "013290"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.2,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          0.0,
-          1.0,
-          0.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "JESSUP, JUSTINIAN",
-        "player_code": "013290"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.3,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          0.0,
-          3.0,
-          2.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "JESSUP, JUSTINIAN",
-        "player_code": "013290"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.4,
-        "n_games": 4,
-        "recent_values": [
-          12.0,
-          16.0,
-          8.0,
-          2.0
-        ],
-        "stat_key": "points",
-        "name": "DA SILVA, OSCAR",
-        "player_code": "011244"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 5.4,
-        "n_games": 4,
-        "recent_values": [
-          7.0,
-          12.0,
-          5.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "DA SILVA, OSCAR",
-        "player_code": "011244"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.5,
-        "n_games": 4,
-        "recent_values": [
-          0.0,
-          0.0,
-          3.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "DA SILVA, OSCAR",
-        "player_code": "011244"
-      }
-    ],
-    "away_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 15.7,
-        "n_games": 5,
-        "recent_values": [
-          28.0,
-          11.0,
-          25.0,
-          18.0,
-          15.0
-        ],
-        "stat_key": "points",
-        "name": "HIFI, NADIR",
-        "player_code": "012640"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.6,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          3.0,
-          3.0,
-          3.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "HIFI, NADIR",
-        "player_code": "012640"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.4,
-        "n_games": 5,
-        "recent_values": [
-          9.0,
-          4.0,
-          8.0,
-          5.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "HIFI, NADIR",
-        "player_code": "012640"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.4,
-        "n_games": 5,
-        "recent_values": [
-          14.0,
-          13.0,
-          5.0,
-          16.0,
-          21.0
-        ],
-        "stat_key": "points",
-        "name": "RHODEN, JARED",
-        "player_code": "014178"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.0,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          2.0,
-          4.0,
-          3.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "RHODEN, JARED",
-        "player_code": "014178"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.3,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          1.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "RHODEN, JARED",
-        "player_code": "014178"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.9,
-        "n_games": 4,
-        "recent_values": [
-          13.0,
-          19.0,
-          8.0,
-          7.0
-        ],
-        "stat_key": "points",
-        "name": "WARREN, TJ",
-        "player_code": "015168"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.9,
-        "n_games": 4,
-        "recent_values": [
-          5.0,
-          5.0,
-          3.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "WARREN, TJ",
-        "player_code": "015168"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.6,
-        "n_games": 4,
-        "recent_values": [
-          2.0,
-          0.0,
-          1.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "WARREN, TJ",
-        "player_code": "015168"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.2,
-        "n_games": 4,
-        "recent_values": [
-          22.0,
-          1.0,
-          12.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "NTILIKINA, FRANK",
-        "player_code": "006591"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.3,
-        "n_games": 4,
-        "recent_values": [
-          2.0,
-          1.0,
-          2.0,
-          0.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "NTILIKINA, FRANK",
-        "player_code": "006591"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.0,
-        "n_games": 4,
-        "recent_values": [
-          3.0,
-          2.0,
-          4.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "NTILIKINA, FRANK",
-        "player_code": "006591"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.4,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          12.0,
-          11.0,
-          8.0,
-          7.0
-        ],
-        "stat_key": "points",
-        "name": "HERRERA, SEBASTIAN",
-        "player_code": "012611"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.4,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          3.0,
-          0.0,
-          0.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "HERRERA, SEBASTIAN",
-        "player_code": "012611"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.9,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          6.0,
-          1.0,
-          1.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "HERRERA, SEBASTIAN",
-        "player_code": "012611"
-      }
-    ],
-    "exp_home": 92.7,
-    "exp_away": 96.4,
-    "exp_total": 189.1,
-    "total_std": 12.7
-  },
-  {
-    "date": "2026-12-03T20:45:00",
-    "season": "E2026",
-    "game_code": 145,
-    "match": "FC Barcelona @ Real Madrid",
-    "home_team": "Real Madrid",
-    "away_team": "FC Barcelona",
-    "home_tv_code": "RMB",
-    "away_tv_code": "BAR",
-    "home_form": {
-      "avg_scored": 96.0,
-      "avg_allowed": 93.4,
-      "n_games": 5,
-      "scored_list": [
-        112.0,
-        105.0,
-        79.0,
-        76.0,
-        108.0
-      ],
-      "allowed_list": [
-        115.0,
-        84.0,
-        83.0,
-        92.0,
-        93.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 86.4,
-      "avg_allowed": 87.8,
-      "n_games": 5,
-      "scored_list": [
-        93.0,
-        76.0,
-        86.0,
-        100.0,
-        77.0
-      ],
-      "allowed_list": [
-        90.0,
-        74.0,
-        89.0,
-        103.0,
-        83.0
-      ]
-    },
-    "home_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 14.2,
-        "n_games": 3,
-        "recent_values": [
-          22.0,
-          17.0,
-          15.0
-        ],
-        "stat_key": "points",
-        "name": "MALEDON, THEO",
-        "player_code": "007027"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.7,
-        "n_games": 3,
-        "recent_values": [
-          6.0,
-          3.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MALEDON, THEO",
-        "player_code": "007027"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.2,
-        "n_games": 3,
-        "recent_values": [
-          3.0,
-          7.0,
-          2.0
-        ],
-        "stat_key": "assistances",
-        "name": "MALEDON, THEO",
-        "player_code": "007027"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.4,
-        "n_games": 5,
-        "recent_values": [
-          27.0,
-          11.0,
-          13.0,
-          6.0,
-          20.0
-        ],
-        "stat_key": "points",
-        "name": "FELIZ, ANDRES",
-        "player_code": "011247"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.3,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          4.0,
-          5.0,
-          5.0,
-          5.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "FELIZ, ANDRES",
-        "player_code": "011247"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.1,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          7.0,
-          2.0,
-          3.0,
-          2.0
-        ],
-        "stat_key": "assistances",
-        "name": "FELIZ, ANDRES",
-        "player_code": "011247"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.1,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          22.0,
-          8.0,
-          7.0,
-          14.0
-        ],
-        "stat_key": "points",
-        "name": "LUWAWU-CABARROT, TIMOTHE",
-        "player_code": "012080"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.9,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          1.0,
-          2.0,
-          2.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "LUWAWU-CABARROT, TIMOTHE",
-        "player_code": "012080"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.5,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          0.0,
-          0.0,
-          2.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "LUWAWU-CABARROT, TIMOTHE",
-        "player_code": "012080"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.4,
-        "n_games": 5,
-        "recent_values": [
-          23.0,
-          8.0,
-          7.0,
-          5.0,
-          7.0
-        ],
-        "stat_key": "points",
-        "name": "ABALDE, ALBERTO",
-        "player_code": "003733"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.2,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          2.0,
-          5.0,
-          0.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "ABALDE, ALBERTO",
-        "player_code": "003733"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.3,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          1.0,
-          0.0,
-          2.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "ABALDE, ALBERTO",
-        "player_code": "003733"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.4,
-        "n_games": 5,
-        "recent_values": [
-          13.0,
-          4.0,
-          5.0,
-          2.0,
-          16.0
-        ],
-        "stat_key": "points",
-        "name": "TAVARES, WALTER",
-        "player_code": "005791"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 5.3,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          3.0,
-          8.0,
-          4.0,
-          8.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "TAVARES, WALTER",
-        "player_code": "005791"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.6,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          1.0,
-          0.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "TAVARES, WALTER",
-        "player_code": "005791"
-      }
-    ],
-    "away_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 15.0,
-        "n_games": 5,
-        "recent_values": [
-          20.0,
-          24.0,
-          15.0,
-          21.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "ROBINSON, JUSTIN",
-        "player_code": "014008"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.4,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          1.0,
-          3.0,
-          0.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "ROBINSON, JUSTIN",
-        "player_code": "014008"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.2,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          1.0,
-          7.0,
-          9.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "ROBINSON, JUSTIN",
-        "player_code": "014008"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.7,
-        "n_games": 5,
-        "recent_values": [
-          22.0,
-          4.0,
-          8.0,
-          22.0,
-          2.0
-        ],
-        "stat_key": "points",
-        "name": "BRIZUELA, DARIO",
-        "player_code": "009992"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.8,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          2.0,
-          6.0,
-          5.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BRIZUELA, DARIO",
-        "player_code": "009992"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.3,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          3.0,
-          9.0,
-          4.0,
-          2.0
-        ],
-        "stat_key": "assistances",
-        "name": "BRIZUELA, DARIO",
-        "player_code": "009992"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.0,
-        "n_games": 5,
-        "recent_values": [
-          11.0,
-          13.0,
-          7.0,
-          4.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "MARTIN, TYRESE",
-        "player_code": "015138"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.6,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          6.0,
-          4.0,
-          6.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MARTIN, TYRESE",
-        "player_code": "015138"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.9,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          3.0,
-          2.0,
-          1.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "MARTIN, TYRESE",
-        "player_code": "015138"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.6,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          7.0,
-          17.0,
-          11.0,
-          6.0
-        ],
-        "stat_key": "points",
-        "name": "BALCEROWSKI, OLEK",
-        "player_code": "007553"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.8,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          4.0,
-          6.0,
-          1.0,
-          0.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BALCEROWSKI, OLEK",
-        "player_code": "007553"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.4,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          3.0,
-          1.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "BALCEROWSKI, OLEK",
-        "player_code": "007553"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.1,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          9.0,
-          8.0,
-          3.0,
-          18.0
-        ],
-        "stat_key": "points",
-        "name": "UMUDE, STANLEY",
-        "player_code": "015139"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.5,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          5.0,
-          1.0,
-          0.0,
-          6.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "UMUDE, STANLEY",
-        "player_code": "015139"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.2,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          1.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "UMUDE, STANLEY",
-        "player_code": "015139"
-      }
-    ],
-    "exp_home": 92.9,
-    "exp_away": 89.4,
-    "exp_total": 182.3,
-    "total_std": 12.7
-  },
-  {
-    "date": "2026-12-03T21:00:00",
-    "season": "E2026",
-    "game_code": 149,
-    "match": "Partizan Mozzart Bet Belgrade @ Virtus Bologna",
-    "home_team": "Virtus Bologna",
-    "away_team": "Partizan Mozzart Bet Belgrade",
-    "home_tv_code": "VIR",
-    "away_tv_code": "PAR",
-    "home_form": {
-      "avg_scored": 89.0,
-      "avg_allowed": 90.2,
-      "n_games": 5,
-      "scored_list": [
-        75.0,
-        91.0,
-        84.0,
-        87.0,
-        108.0
-      ],
-      "allowed_list": [
-        93.0,
-        103.0,
-        79.0,
-        92.0,
-        84.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 81.4,
-      "avg_allowed": 73.4,
-      "n_games": 5,
-      "scored_list": [
-        88.0,
-        80.0,
-        64.0,
-        91.0,
-        84.0
-      ],
-      "allowed_list": [
-        67.0,
-        66.0,
-        76.0,
-        87.0,
-        71.0
-      ]
-    },
-    "home_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 12.0,
-        "n_games": 5,
-        "recent_values": [
-          19.0,
-          10.0,
-          15.0,
-          9.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "DIARRA, ALIOU",
-        "player_code": "014108"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 6.4,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          6.0,
-          9.0,
-          7.0,
-          9.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "DIARRA, ALIOU",
-        "player_code": "014108"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.6,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          1.0,
-          0.0,
-          1.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "DIARRA, ALIOU",
-        "player_code": "014108"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.9,
-        "n_games": 5,
-        "recent_values": [
-          12.0,
-          9.0,
-          10.0,
-          12.0,
-          11.0
-        ],
-        "stat_key": "points",
-        "name": "FRAZIER, TRENT",
-        "player_code": "015029"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.5,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          1.0,
-          0.0,
-          1.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "FRAZIER, TRENT",
-        "player_code": "015029"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.8,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          10.0,
-          1.0,
-          3.0,
-          6.0
-        ],
-        "stat_key": "assistances",
-        "name": "FRAZIER, TRENT",
-        "player_code": "015029"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.9,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          11.0,
-          8.0,
-          13.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "CARR, MARCUS",
-        "player_code": "012707"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.8,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          2.0,
-          1.0,
-          2.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "CARR, MARCUS",
-        "player_code": "012707"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.6,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          6.0,
-          7.0,
-          1.0,
-          5.0
-        ],
-        "stat_key": "assistances",
-        "name": "CARR, MARCUS",
-        "player_code": "012707"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.5,
-        "n_games": 3,
-        "recent_values": [
-          7.0,
-          10.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "KLINTMAN, BO",
-        "player_code": "014738"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.6,
-        "n_games": 3,
-        "recent_values": [
-          3.0,
-          2.0,
-          9.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "KLINTMAN, BO",
-        "player_code": "014738"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.3,
-        "n_games": 3,
-        "recent_values": [
-          1.0,
-          2.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "KLINTMAN, BO",
-        "player_code": "014738"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.0,
-        "n_games": 5,
-        "recent_values": [
-          15.0,
-          7.0,
-          9.0,
-          4.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "MOORE, WENDELL",
-        "player_code": "014737"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.4,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          0.0,
-          7.0,
-          6.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MOORE, WENDELL",
-        "player_code": "014737"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.2,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          1.0,
-          3.0,
-          5.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "MOORE, WENDELL",
-        "player_code": "014737"
-      }
-    ],
-    "away_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 15.8,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          16.0,
-          21.0,
-          21.0,
-          21.0
-        ],
-        "stat_key": "points",
-        "name": "JONES, CARLIK",
-        "player_code": "013369"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.7,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          4.0,
-          2.0,
-          3.0,
-          5.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "JONES, CARLIK",
-        "player_code": "013369"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.3,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          6.0,
-          5.0,
-          4.0,
-          6.0
-        ],
-        "stat_key": "assistances",
-        "name": "JONES, CARLIK",
-        "player_code": "013369"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.5,
-        "n_games": 4,
-        "recent_values": [
-          17.0,
-          9.0,
-          11.0,
-          7.0
-        ],
-        "stat_key": "points",
-        "name": "JEKIRI, TONYE",
-        "player_code": "009733"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.4,
-        "n_games": 4,
-        "recent_values": [
-          6.0,
-          4.0,
-          4.0,
-          5.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "JEKIRI, TONYE",
-        "player_code": "009733"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.5,
-        "n_games": 4,
-        "recent_values": [
-          2.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "JEKIRI, TONYE",
-        "player_code": "009733"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.8,
-        "n_games": 2,
-        "recent_values": [
-          14.0,
-          8.0
-        ],
-        "stat_key": "points",
-        "name": "HAYES, KEVARRIUS",
-        "player_code": "010390"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 5.3,
-        "n_games": 2,
-        "recent_values": [
-          5.0,
-          9.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "HAYES, KEVARRIUS",
-        "player_code": "010390"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.7,
-        "n_games": 2,
-        "recent_values": [
-          1.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "HAYES, KEVARRIUS",
-        "player_code": "010390"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.4,
-        "n_games": 2,
-        "recent_values": [
-          14.0,
-          6.0
-        ],
-        "stat_key": "points",
-        "name": "STEVENS, LAMAR",
-        "player_code": "014009"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.7,
-        "n_games": 2,
-        "recent_values": [
-          8.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "STEVENS, LAMAR",
-        "player_code": "014009"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.2,
-        "n_games": 2,
-        "recent_values": [
-          3.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "STEVENS, LAMAR",
-        "player_code": "014009"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.3,
-        "n_games": 2,
-        "recent_values": [
-          16.0,
-          4.0
-        ],
-        "stat_key": "points",
-        "name": "THOMPSON, ETHAN",
-        "player_code": "014742"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.3,
-        "n_games": 2,
-        "recent_values": [
-          4.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "THOMPSON, ETHAN",
-        "player_code": "014742"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.2,
-        "n_games": 2,
-        "recent_values": [
-          4.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "THOMPSON, ETHAN",
-        "player_code": "014742"
-      }
-    ],
-    "exp_home": 82.3,
-    "exp_away": 84.8,
-    "exp_total": 167.1,
-    "total_std": 12.7
-  },
-  {
-    "date": "2026-12-03T21:00:00",
-    "season": "E2026",
-    "game_code": 148,
-    "match": "Maccabi Rapyd Tel Aviv @ Kosner Baskonia Vitoria-Gasteiz",
-    "home_team": "Kosner Baskonia Vitoria-Gasteiz",
-    "away_team": "Maccabi Rapyd Tel Aviv",
-    "home_tv_code": "KBA",
-    "away_tv_code": "MTA",
-    "home_form": {
-      "avg_scored": 76.0,
-      "avg_allowed": 86.0,
-      "n_games": 5,
-      "scored_list": [
-        65.0,
-        66.0,
-        82.0,
-        81.0,
-        86.0
-      ],
-      "allowed_list": [
-        84.0,
-        80.0,
-        85.0,
-        100.0,
-        81.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 80.6,
-      "avg_allowed": 83.4,
-      "n_games": 5,
-      "scored_list": [
-        67.0,
-        80.0,
-        95.0,
-        74.0,
-        87.0
-      ],
-      "allowed_list": [
-        88.0,
-        73.0,
-        97.0,
-        80.0,
-        79.0
-      ]
-    },
-    "home_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.3,
-        "n_games": 3,
-        "recent_values": [
-          12.0,
-          16.0,
-          8.0
-        ],
-        "stat_key": "points",
-        "name": "KAMENJAS, KENAN",
-        "player_code": "008325"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 6.0,
-        "n_games": 3,
-        "recent_values": [
-          12.0,
-          13.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "KAMENJAS, KENAN",
-        "player_code": "008325"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.5,
-        "n_games": 3,
-        "recent_values": [
-          1.0,
-          1.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "KAMENJAS, KENAN",
-        "player_code": "008325"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.2,
-        "n_games": 5,
-        "recent_values": [
-          12.0,
-          6.0,
-          15.0,
-          17.0,
-          7.0
-        ],
-        "stat_key": "points",
-        "name": "STEWART, DJ",
-        "player_code": "012700"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.2,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          5.0,
-          3.0,
-          7.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "STEWART, DJ",
-        "player_code": "012700"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.6,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          1.0,
-          2.0,
-          2.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "STEWART, DJ",
-        "player_code": "012700"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.0,
-        "n_games": 5,
-        "recent_values": [
-          12.0,
-          5.0,
-          7.0,
-          16.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "SIMMONS, KOBI",
-        "player_code": "014152"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.1,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          2.0,
-          2.0,
-          4.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "SIMMONS, KOBI",
-        "player_code": "014152"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.9,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          3.0,
-          7.0,
-          5.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "SIMMONS, KOBI",
-        "player_code": "014152"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.8,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          15.0,
-          13.0,
-          7.0,
-          14.0
-        ],
-        "stat_key": "points",
-        "name": "DUARTE, CHRIS",
-        "player_code": "014735"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.6,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          3.0,
-          2.0,
-          2.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "DUARTE, CHRIS",
-        "player_code": "014735"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.0,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          3.0,
-          4.0,
-          2.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "DUARTE, CHRIS",
-        "player_code": "014735"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.3,
-        "n_games": 2,
-        "recent_values": [
-          12.0,
-          7.0
-        ],
-        "stat_key": "points",
-        "name": "SMITS, ROLANDS",
-        "player_code": "007109"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.1,
-        "n_games": 2,
-        "recent_values": [
-          3.0,
-          5.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "SMITS, ROLANDS",
-        "player_code": "007109"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.9,
-        "n_games": 2,
-        "recent_values": [
-          1.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "SMITS, ROLANDS",
-        "player_code": "007109"
-      }
-    ],
-    "away_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 12.3,
-        "n_games": 5,
-        "recent_values": [
-          10.0,
-          10.0,
-          12.0,
-          17.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "MADAR, YAM",
-        "player_code": "011052"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.8,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          1.0,
-          1.0,
-          4.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MADAR, YAM",
-        "player_code": "011052"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.5,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          7.0,
-          6.0,
-          5.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "MADAR, YAM",
-        "player_code": "011052"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.5,
-        "n_games": 5,
-        "recent_values": [
-          8.0,
-          14.0,
-          15.0,
-          8.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "CLARK III, JIMMY",
-        "player_code": "013699"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.0,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          3.0,
-          5.0,
-          1.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "CLARK III, JIMMY",
-        "player_code": "013699"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.3,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          4.0,
-          7.0,
-          4.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "CLARK III, JIMMY",
-        "player_code": "013699"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.5,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          5.0,
-          18.0,
-          7.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "WALLACE, KEATON",
-        "player_code": "015085"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.4,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          3.0,
-          2.0,
-          2.0,
-          5.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "WALLACE, KEATON",
-        "player_code": "015085"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.4,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          3.0,
-          2.0,
-          0.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "WALLACE, KEATON",
-        "player_code": "015085"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.2,
-        "n_games": 3,
-        "recent_values": [
-          5.0,
-          12.0,
-          10.0
-        ],
-        "stat_key": "points",
-        "name": "BALDWIN, KAMAR",
-        "player_code": "012597"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.0,
-        "n_games": 3,
-        "recent_values": [
-          2.0,
-          2.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BALDWIN, KAMAR",
-        "player_code": "012597"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.7,
-        "n_games": 3,
-        "recent_values": [
-          2.0,
-          2.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "BALDWIN, KAMAR",
-        "player_code": "012597"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 8.5,
-        "n_games": 5,
-        "recent_values": [
-          8.0,
-          14.0,
-          10.0,
-          0.0,
-          7.0
-        ],
-        "stat_key": "points",
-        "name": "COLSON, BONZIE",
-        "player_code": "009783"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.7,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          5.0,
-          6.0,
-          3.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "COLSON, BONZIE",
-        "player_code": "009783"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.1,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "COLSON, BONZIE",
-        "player_code": "009783"
-      }
-    ],
-    "exp_home": 79.4,
-    "exp_away": 83.7,
-    "exp_total": 163.1,
-    "total_std": 12.7
-  },
-  {
     "date": "2026-12-04T18:00:00",
     "season": "E2026",
     "game_code": 146,
@@ -5540,41 +1692,41 @@
     "home_tv_code": "FBT",
     "away_tv_code": "EFS",
     "home_form": {
-      "avg_scored": 92.2,
-      "avg_allowed": 82.4,
+      "avg_scored": 94.4,
+      "avg_allowed": 86.4,
       "n_games": 5,
       "scored_list": [
-        84.0,
         109.0,
         115.0,
         70.0,
-        83.0
+        83.0,
+        95.0
       ],
       "allowed_list": [
-        65.0,
         111.0,
         81.0,
         78.0,
-        77.0
+        77.0,
+        85.0
       ]
     },
     "away_form": {
-      "avg_scored": 91.2,
-      "avg_allowed": 86.6,
+      "avg_scored": 88.8,
+      "avg_allowed": 83.4,
       "n_games": 5,
       "scored_list": [
-        90.0,
         103.0,
         75.0,
         107.0,
-        81.0
+        81.0,
+        78.0
       ],
       "allowed_list": [
-        95.0,
         91.0,
         80.0,
         81.0,
-        86.0
+        86.0,
+        79.0
       ]
     },
     "home_props": [
@@ -5582,14 +1734,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 14.4,
+        "projected": 13.7,
         "n_games": 5,
         "recent_values": [
-          19.0,
           32.0,
           11.0,
           17.0,
-          11.0
+          11.0,
+          14.0
         ],
         "stat_key": "points",
         "name": "HORTON TUCKER, TALEN",
@@ -5599,69 +1751,18 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.9,
+        "projected": 3.3,
         "n_games": 5,
         "recent_values": [
-          5.0,
           10.0,
           0.0,
           4.0,
-          3.0
+          3.0,
+          1.0
         ],
         "stat_key": "totalRebounds",
         "name": "HORTON TUCKER, TALEN",
         "player_code": "014124"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.9,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          2.0,
-          4.0,
-          0.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "HORTON TUCKER, TALEN",
-        "player_code": "014124"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.3,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          5.0,
-          25.0,
-          11.0,
-          19.0
-        ],
-        "stat_key": "points",
-        "name": "LARKIN, SHANE",
-        "player_code": "007200"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.7,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          4.0,
-          2.0,
-          4.0,
-          0.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "LARKIN, SHANE",
-        "player_code": "007200"
       },
       {
         "label": "Assists",
@@ -5670,11 +1771,62 @@
         "projected": 2.2,
         "n_games": 5,
         "recent_values": [
-          1.0,
+          2.0,
+          4.0,
+          0.0,
+          0.0,
+          4.0
+        ],
+        "stat_key": "assistances",
+        "name": "HORTON TUCKER, TALEN",
+        "player_code": "014124"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 13.8,
+        "n_games": 5,
+        "recent_values": [
+          5.0,
+          25.0,
+          11.0,
+          19.0,
+          15.0
+        ],
+        "stat_key": "points",
+        "name": "LARKIN, SHANE",
+        "player_code": "007200"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.0,
+        "n_games": 5,
+        "recent_values": [
+          4.0,
+          2.0,
+          4.0,
+          0.0,
+          3.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "LARKIN, SHANE",
+        "player_code": "007200"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.1,
+        "n_games": 5,
+        "recent_values": [
           2.0,
           1.0,
           1.0,
-          4.0
+          4.0,
+          1.0
         ],
         "stat_key": "assistances",
         "name": "LARKIN, SHANE",
@@ -5684,14 +1836,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.4,
+        "projected": 11.9,
         "n_games": 5,
         "recent_values": [
-          8.0,
           22.0,
           7.0,
           13.0,
-          5.0
+          5.0,
+          17.0
         ],
         "stat_key": "points",
         "name": "BALDWIN IV, WADE",
@@ -5701,14 +1853,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.9,
+        "projected": 4.0,
         "n_games": 5,
         "recent_values": [
-          3.0,
           1.0,
           3.0,
           4.0,
-          6.0
+          6.0,
+          4.0
         ],
         "stat_key": "totalRebounds",
         "name": "BALDWIN IV, WADE",
@@ -5721,11 +1873,11 @@
         "projected": 3.4,
         "n_games": 5,
         "recent_values": [
-          1.0,
           4.0,
           4.0,
           4.0,
-          5.0
+          5.0,
+          3.0
         ],
         "stat_key": "assistances",
         "name": "BALDWIN IV, WADE",
@@ -5735,18 +1887,69 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.8,
+        "projected": 11.5,
         "n_games": 5,
         "recent_values": [
-          9.0,
           11.0,
           8.0,
           0.0,
-          26.0
+          26.0,
+          10.0
         ],
         "stat_key": "points",
         "name": "SHIELDS, SHAVON",
         "player_code": "007831"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.9,
+        "n_games": 5,
+        "recent_values": [
+          3.0,
+          1.0,
+          2.0,
+          6.0,
+          5.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "SHIELDS, SHAVON",
+        "player_code": "007831"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.1,
+        "n_games": 5,
+        "recent_values": [
+          4.0,
+          2.0,
+          1.0,
+          1.0,
+          2.0
+        ],
+        "stat_key": "assistances",
+        "name": "SHIELDS, SHAVON",
+        "player_code": "007831"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 11.7,
+        "n_games": 5,
+        "recent_values": [
+          11.0,
+          7.0,
+          3.0,
+          7.0,
+          24.0
+        ],
+        "stat_key": "points",
+        "name": "CLYBURN, WILL",
+        "player_code": "004888"
       },
       {
         "label": "Rebounds",
@@ -5756,14 +1959,14 @@
         "n_games": 5,
         "recent_values": [
           2.0,
-          3.0,
-          1.0,
           2.0,
-          6.0
+          1.0,
+          4.0,
+          5.0
         ],
         "stat_key": "totalRebounds",
-        "name": "SHIELDS, SHAVON",
-        "player_code": "007831"
+        "name": "CLYBURN, WILL",
+        "player_code": "004888"
       },
       {
         "label": "Assists",
@@ -5772,57 +1975,15 @@
         "projected": 1.9,
         "n_games": 5,
         "recent_values": [
-          1.0,
-          4.0,
+          3.0,
           2.0,
-          1.0,
-          1.0
+          0.0,
+          0.0,
+          3.0
         ],
         "stat_key": "assistances",
-        "name": "SHIELDS, SHAVON",
-        "player_code": "007831"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.8,
-        "n_games": 2,
-        "recent_values": [
-          13.0,
-          4.0
-        ],
-        "stat_key": "points",
-        "name": "KEY, BRAXTON",
-        "player_code": "014168"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.2,
-        "n_games": 2,
-        "recent_values": [
-          5.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "KEY, BRAXTON",
-        "player_code": "014168"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.7,
-        "n_games": 2,
-        "recent_values": [
-          1.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "KEY, BRAXTON",
-        "player_code": "014168"
+        "name": "CLYBURN, WILL",
+        "player_code": "004888"
       }
     ],
     "away_props": [
@@ -5830,56 +1991,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 12.4,
-        "n_games": 2,
-        "recent_values": [
-          14.0,
-          15.0
-        ],
-        "stat_key": "points",
-        "name": "FERNANDO, BRUNO",
-        "player_code": "013667"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 6.4,
-        "n_games": 2,
-        "recent_values": [
-          10.0,
-          10.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "FERNANDO, BRUNO",
-        "player_code": "013667"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.0,
-        "n_games": 2,
-        "recent_values": [
-          3.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "FERNANDO, BRUNO",
-        "player_code": "013667"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.4,
+        "projected": 12.7,
         "n_games": 5,
         "recent_values": [
-          3.0,
           22.0,
           8.0,
           20.0,
-          16.0
+          16.0,
+          8.0
         ],
         "stat_key": "points",
         "name": "LOYD, JORDAN",
@@ -5889,14 +2008,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.9,
+        "projected": 3.5,
         "n_games": 5,
         "recent_values": [
-          1.0,
           5.0,
           6.0,
           4.0,
-          3.0
+          3.0,
+          1.0
         ],
         "stat_key": "totalRebounds",
         "name": "LOYD, JORDAN",
@@ -5906,14 +2025,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 2.0,
+        "projected": 2.2,
         "n_games": 5,
         "recent_values": [
-          3.0,
           0.0,
           1.0,
           2.0,
-          2.0
+          2.0,
+          3.0
         ],
         "stat_key": "assistances",
         "name": "LOYD, JORDAN",
@@ -5923,14 +2042,65 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.5,
+        "projected": 12.4,
         "n_games": 5,
         "recent_values": [
+          11.0,
           20.0,
           20.0,
           9.0,
+          10.0
+        ],
+        "stat_key": "points",
+        "name": "STRAZEL, MATTHEW",
+        "player_code": "008099"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.8,
+        "n_games": 5,
+        "recent_values": [
+          2.0,
+          2.0,
+          1.0,
+          3.0,
+          2.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "STRAZEL, MATTHEW",
+        "player_code": "008099"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 4.8,
+        "n_games": 5,
+        "recent_values": [
+          8.0,
+          5.0,
+          6.0,
           4.0,
-          13.0
+          8.0
+        ],
+        "stat_key": "assistances",
+        "name": "STRAZEL, MATTHEW",
+        "player_code": "008099"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 11.9,
+        "n_games": 5,
+        "recent_values": [
+          20.0,
+          9.0,
+          4.0,
+          13.0,
+          16.0
         ],
         "stat_key": "points",
         "name": "MALCOLM, COLLIN",
@@ -5940,14 +2110,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 4.0,
+        "projected": 5.0,
         "n_games": 5,
         "recent_values": [
-          6.0,
           5.0,
           3.0,
           3.0,
-          4.0
+          4.0,
+          10.0
         ],
         "stat_key": "totalRebounds",
         "name": "MALCOLM, COLLIN",
@@ -5960,10 +2130,10 @@
         "projected": 2.2,
         "n_games": 5,
         "recent_values": [
-          2.0,
           1.0,
           2.0,
           3.0,
+          2.0,
           2.0
         ],
         "stat_key": "assistances",
@@ -5974,108 +2144,99 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.5,
+        "projected": 11.3,
         "n_games": 5,
         "recent_values": [
-          33.0,
-          9.0,
-          5.0,
+          12.0,
           15.0,
-          2.0
+          12.0,
+          11.0,
+          10.0
         ],
         "stat_key": "points",
-        "name": "PAYNE, CAMERON",
-        "player_code": "014213"
+        "name": "SARIC, DARIO",
+        "player_code": "003112"
       },
       {
         "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 5.3,
+        "n_games": 5,
+        "recent_values": [
+          4.0,
+          4.0,
+          7.0,
+          9.0,
+          5.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "SARIC, DARIO",
+        "player_code": "003112"
+      },
+      {
+        "label": "Assists",
         "dist": "poisson",
         "std": null,
         "projected": 2.1,
         "n_games": 5,
         "recent_values": [
-          2.0,
-          0.0,
+          3.0,
+          3.0,
+          3.0,
           1.0,
-          2.0,
-          0.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "PAYNE, CAMERON",
-        "player_code": "014213"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.8,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          8.0,
-          6.0,
-          8.0,
-          4.0
+          1.0
         ],
         "stat_key": "assistances",
-        "name": "PAYNE, CAMERON",
-        "player_code": "014213"
+        "name": "SARIC, DARIO",
+        "player_code": "003112"
       },
       {
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 12.5,
-        "n_games": 5,
+        "projected": 11.0,
+        "n_games": 2,
         "recent_values": [
-          4.0,
-          11.0,
-          20.0,
-          20.0,
-          9.0
+          15.0,
+          8.0
         ],
         "stat_key": "points",
-        "name": "STRAZEL, MATTHEW",
-        "player_code": "008099"
+        "name": "FERNANDO, BRUNO",
+        "player_code": "013667"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 2.7,
-        "n_games": 5,
+        "projected": 5.5,
+        "n_games": 2,
         "recent_values": [
-          1.0,
-          2.0,
-          2.0,
-          1.0,
-          3.0
+          10.0,
+          6.0
         ],
         "stat_key": "totalRebounds",
-        "name": "STRAZEL, MATTHEW",
-        "player_code": "008099"
+        "name": "FERNANDO, BRUNO",
+        "player_code": "013667"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 4.3,
-        "n_games": 5,
+        "projected": 1.7,
+        "n_games": 2,
         "recent_values": [
-          5.0,
-          8.0,
-          5.0,
-          6.0,
-          4.0
+          0.0,
+          1.0
         ],
         "stat_key": "assistances",
-        "name": "STRAZEL, MATTHEW",
-        "player_code": "008099"
+        "name": "FERNANDO, BRUNO",
+        "player_code": "013667"
       }
     ],
-    "exp_home": 87.6,
-    "exp_away": 85.6,
-    "exp_total": 173.2,
+    "exp_home": 87.1,
+    "exp_away": 84.8,
+    "exp_total": 172.0,
     "total_std": 12.7
   },
   {
@@ -6107,22 +2268,22 @@
       ]
     },
     "away_form": {
-      "avg_scored": 76.0,
-      "avg_allowed": 86.0,
+      "avg_scored": 80.8,
+      "avg_allowed": 82.0,
       "n_games": 5,
       "scored_list": [
-        65.0,
         66.0,
         82.0,
         81.0,
-        86.0
+        86.0,
+        89.0
       ],
       "allowed_list": [
-        84.0,
         80.0,
         85.0,
         100.0,
-        81.0
+        81.0,
+        64.0
       ]
     },
     "home_props": [
@@ -6387,59 +2548,107 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.3,
-        "n_games": 3,
+        "projected": 12.4,
+        "n_games": 5,
         "recent_values": [
-          12.0,
-          16.0,
-          8.0
+          15.0,
+          13.0,
+          7.0,
+          14.0,
+          16.0
         ],
         "stat_key": "points",
-        "name": "KAMENJAS, KENAN",
-        "player_code": "008325"
+        "name": "DUARTE, CHRIS",
+        "player_code": "014735"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 6.0,
-        "n_games": 3,
+        "projected": 2.9,
+        "n_games": 5,
         "recent_values": [
-          12.0,
-          13.0,
-          2.0
+          3.0,
+          2.0,
+          2.0,
+          1.0,
+          3.0
         ],
         "stat_key": "totalRebounds",
-        "name": "KAMENJAS, KENAN",
-        "player_code": "008325"
+        "name": "DUARTE, CHRIS",
+        "player_code": "014735"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.5,
-        "n_games": 3,
+        "projected": 1.9,
+        "n_games": 5,
         "recent_values": [
-          1.0,
-          1.0,
-          0.0
+          3.0,
+          4.0,
+          2.0,
+          0.0,
+          1.0
         ],
         "stat_key": "assistances",
-        "name": "KAMENJAS, KENAN",
-        "player_code": "008325"
+        "name": "DUARTE, CHRIS",
+        "player_code": "014735"
       },
       {
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.2,
-        "n_games": 5,
+        "projected": 11.9,
+        "n_games": 2,
+        "recent_values": [
+          11.0,
+          15.0
+        ],
+        "stat_key": "points",
+        "name": "PERRIN, ZACHARIE",
+        "player_code": "011579"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 5.8,
+        "n_games": 2,
         "recent_values": [
           12.0,
+          6.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "PERRIN, ZACHARIE",
+        "player_code": "011579"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.6,
+        "n_games": 2,
+        "recent_values": [
+          1.0,
+          4.0
+        ],
+        "stat_key": "assistances",
+        "name": "PERRIN, ZACHARIE",
+        "player_code": "011579"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 10.7,
+        "n_games": 5,
+        "recent_values": [
           6.0,
           15.0,
           17.0,
-          7.0
+          7.0,
+          9.0
         ],
         "stat_key": "points",
         "name": "STEWART, DJ",
@@ -6449,13 +2658,13 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 4.2,
+        "projected": 4.0,
         "n_games": 5,
         "recent_values": [
-          3.0,
           5.0,
           3.0,
           7.0,
+          3.0,
           3.0
         ],
         "stat_key": "totalRebounds",
@@ -6466,13 +2675,13 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.6,
+        "projected": 1.4,
         "n_games": 5,
         "recent_values": [
-          0.0,
           1.0,
           2.0,
           2.0,
+          0.0,
           0.0
         ],
         "stat_key": "assistances",
@@ -6483,14 +2692,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.0,
+        "projected": 10.8,
         "n_games": 5,
         "recent_values": [
-          12.0,
           5.0,
           7.0,
           16.0,
-          12.0
+          12.0,
+          10.0
         ],
         "stat_key": "points",
         "name": "SIMMONS, KOBI",
@@ -6500,13 +2709,13 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.1,
+        "projected": 3.0,
         "n_games": 5,
         "recent_values": [
           2.0,
           2.0,
-          2.0,
           4.0,
+          2.0,
           2.0
         ],
         "stat_key": "totalRebounds",
@@ -6517,13 +2726,13 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 3.9,
+        "projected": 3.8,
         "n_games": 5,
         "recent_values": [
-          5.0,
           3.0,
           7.0,
           5.0,
+          4.0,
           4.0
         ],
         "stat_key": "assistances",
@@ -6534,99 +2743,54 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.8,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          15.0,
-          13.0,
-          7.0,
-          14.0
-        ],
-        "stat_key": "points",
-        "name": "DUARTE, CHRIS",
-        "player_code": "014735"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.6,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          3.0,
-          2.0,
-          2.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "DUARTE, CHRIS",
-        "player_code": "014735"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.0,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          3.0,
-          4.0,
-          2.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "DUARTE, CHRIS",
-        "player_code": "014735"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.3,
-        "n_games": 2,
+        "projected": 9.6,
+        "n_games": 4,
         "recent_values": [
           12.0,
-          7.0
+          16.0,
+          8.0,
+          3.0
         ],
         "stat_key": "points",
-        "name": "SMITS, ROLANDS",
-        "player_code": "007109"
+        "name": "KAMENJAS, KENAN",
+        "player_code": "008325"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 4.1,
-        "n_games": 2,
+        "projected": 5.7,
+        "n_games": 4,
         "recent_values": [
-          3.0,
+          12.0,
+          13.0,
+          2.0,
           5.0
         ],
         "stat_key": "totalRebounds",
-        "name": "SMITS, ROLANDS",
-        "player_code": "007109"
+        "name": "KAMENJAS, KENAN",
+        "player_code": "008325"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.9,
-        "n_games": 2,
+        "projected": 2.1,
+        "n_games": 4,
         "recent_values": [
           1.0,
-          1.0
+          1.0,
+          0.0,
+          4.0
         ],
         "stat_key": "assistances",
-        "name": "SMITS, ROLANDS",
-        "player_code": "007109"
+        "name": "KAMENJAS, KENAN",
+        "player_code": "008325"
       }
     ],
-    "exp_home": 88.8,
-    "exp_away": 87.1,
-    "exp_total": 175.9,
+    "exp_home": 84.3,
+    "exp_away": 90.0,
+    "exp_total": 174.4,
     "total_std": 12.7
   },
   {
@@ -6639,22 +2803,22 @@
     "home_tv_code": "HTA",
     "away_tv_code": "ASV",
     "home_form": {
-      "avg_scored": 84.6,
-      "avg_allowed": 91.2,
+      "avg_scored": 81.4,
+      "avg_allowed": 89.2,
       "n_games": 5,
       "scored_list": [
-        90.0,
         73.0,
         85.0,
         96.0,
-        79.0
+        79.0,
+        74.0
       ],
       "allowed_list": [
-        93.0,
         80.0,
         82.0,
         97.0,
-        104.0
+        104.0,
+        83.0
       ]
     },
     "away_form": {
@@ -6681,14 +2845,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 12.9,
+        "projected": 12.7,
         "n_games": 5,
         "recent_values": [
-          25.0,
           12.0,
           15.0,
           16.0,
-          9.0
+          9.0,
+          16.0
         ],
         "stat_key": "points",
         "name": "BRYANT, ELIJAH",
@@ -6698,14 +2862,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 4.1,
+        "projected": 4.5,
         "n_games": 5,
         "recent_values": [
-          3.0,
           5.0,
           6.0,
           4.0,
-          3.0
+          3.0,
+          6.0
         ],
         "stat_key": "totalRebounds",
         "name": "BRYANT, ELIJAH",
@@ -6715,13 +2879,13 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 3.1,
+        "projected": 3.6,
         "n_games": 5,
         "recent_values": [
-          1.0,
           5.0,
           2.0,
           3.0,
+          5.0,
           5.0
         ],
         "stat_key": "assistances",
@@ -6732,14 +2896,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 12.7,
+        "projected": 12.0,
         "n_games": 5,
         "recent_values": [
-          24.0,
           14.0,
           14.0,
           6.0,
-          16.0
+          16.0,
+          13.0
         ],
         "stat_key": "points",
         "name": "MICIC, VASILIJE",
@@ -6752,11 +2916,11 @@
         "projected": 3.5,
         "n_games": 5,
         "recent_values": [
-          3.0,
           5.0,
           2.0,
           5.0,
-          2.0
+          2.0,
+          3.0
         ],
         "stat_key": "totalRebounds",
         "name": "MICIC, VASILIJE",
@@ -6766,14 +2930,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 4.0,
+        "projected": 4.3,
         "n_games": 5,
         "recent_values": [
-          7.0,
           2.0,
           8.0,
           6.0,
-          3.0
+          3.0,
+          7.0
         ],
         "stat_key": "assistances",
         "name": "MICIC, VASILIJE",
@@ -6783,14 +2947,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 13.0,
+        "projected": 12.0,
         "n_games": 5,
         "recent_values": [
-          7.0,
           3.0,
           8.0,
           28.0,
-          15.0
+          15.0,
+          7.0
         ],
         "stat_key": "points",
         "name": "BLAKENEY, ANTONIO",
@@ -6800,13 +2964,13 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 2.5,
+        "projected": 2.7,
         "n_games": 5,
         "recent_values": [
-          4.0,
           2.0,
           0.0,
           0.0,
+          3.0,
           3.0
         ],
         "stat_key": "totalRebounds",
@@ -6817,14 +2981,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.8,
+        "projected": 1.6,
         "n_games": 5,
         "recent_values": [
           0.0,
           0.0,
-          0.0,
           2.0,
-          3.0
+          3.0,
+          0.0
         ],
         "stat_key": "assistances",
         "name": "BLAKENEY, ANTONIO",
@@ -6834,14 +2998,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 9.5,
+        "projected": 10.0,
         "n_games": 5,
         "recent_values": [
-          11.0,
           13.0,
           12.0,
           8.0,
-          4.0
+          4.0,
+          12.0
         ],
         "stat_key": "points",
         "name": "OTURU, DAN",
@@ -6851,14 +3015,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 4.1,
+        "projected": 5.1,
         "n_games": 5,
         "recent_values": [
-          7.0,
           8.0,
           4.0,
           2.0,
-          3.0
+          3.0,
+          10.0
         ],
         "stat_key": "totalRebounds",
         "name": "OTURU, DAN",
@@ -6871,11 +3035,11 @@
         "projected": 1.6,
         "n_games": 5,
         "recent_values": [
-          0.0,
           1.0,
           2.0,
           2.0,
-          0.0
+          0.0,
+          1.0
         ],
         "stat_key": "assistances",
         "name": "OTURU, DAN",
@@ -6885,14 +3049,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 9.4,
+        "projected": 8.9,
         "n_games": 5,
         "recent_values": [
-          4.0,
           8.0,
           16.0,
           8.0,
-          6.0
+          6.0,
+          5.0
         ],
         "stat_key": "points",
         "name": "ODIASE, TAI",
@@ -6905,11 +3069,11 @@
         "projected": 2.5,
         "n_games": 5,
         "recent_values": [
-          0.0,
           1.0,
           4.0,
           3.0,
-          0.0
+          0.0,
+          1.0
         ],
         "stat_key": "totalRebounds",
         "name": "ODIASE, TAI",
@@ -6919,13 +3083,13 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.2,
+        "projected": 1.1,
         "n_games": 5,
         "recent_values": [
-          0.0,
           1.0,
           0.0,
           1.0,
+          0.0,
           0.0
         ],
         "stat_key": "assistances",
@@ -7184,9 +3348,9 @@
         "player_code": "007483"
       }
     ],
-    "exp_home": 94.8,
-    "exp_away": 91.2,
-    "exp_total": 186.0,
+    "exp_home": 92.1,
+    "exp_away": 89.1,
+    "exp_total": 181.2,
     "total_std": 12.7
   },
   {
@@ -7199,41 +3363,41 @@
     "home_tv_code": "VBC",
     "away_tv_code": "CZV",
     "home_form": {
-      "avg_scored": 87.4,
-      "avg_allowed": 79.4,
+      "avg_scored": 86.4,
+      "avg_allowed": 80.4,
       "n_games": 5,
       "scored_list": [
-        84.0,
         102.0,
         76.0,
         92.0,
-        83.0
+        83.0,
+        79.0
       ],
       "allowed_list": [
-        73.0,
         87.0,
         64.0,
         87.0,
-        86.0
+        86.0,
+        78.0
       ]
     },
     "away_form": {
-      "avg_scored": 82.0,
-      "avg_allowed": 92.2,
+      "avg_scored": 86.6,
+      "avg_allowed": 99.8,
       "n_games": 5,
       "scored_list": [
-        62.0,
         84.0,
         77.0,
         103.0,
-        84.0
+        84.0,
+        85.0
       ],
       "allowed_list": [
-        57.0,
         105.0,
         91.0,
         100.0,
-        108.0
+        108.0,
+        95.0
       ]
     },
     "home_props": [
@@ -7241,14 +3405,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 13.8,
+        "projected": 14.7,
         "n_games": 5,
         "recent_values": [
-          15.0,
           14.0,
           12.0,
           20.0,
-          15.0
+          15.0,
+          20.0
         ],
         "stat_key": "points",
         "name": "SHORTS, TJ",
@@ -7258,14 +3422,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 2.8,
+        "projected": 3.0,
         "n_games": 5,
         "recent_values": [
-          3.0,
           1.0,
           6.0,
           1.0,
-          1.0
+          1.0,
+          3.0
         ],
         "stat_key": "totalRebounds",
         "name": "SHORTS, TJ",
@@ -7278,11 +3442,11 @@
         "projected": 5.0,
         "n_games": 5,
         "recent_values": [
-          5.0,
           10.0,
           2.0,
           8.0,
-          7.0
+          7.0,
+          6.0
         ],
         "stat_key": "assistances",
         "name": "SHORTS, TJ",
@@ -7292,14 +3456,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 12.8,
+        "projected": 10.6,
         "n_games": 5,
         "recent_values": [
-          16.0,
           14.0,
           15.0,
           12.0,
-          14.0
+          14.0,
+          3.0
         ],
         "stat_key": "points",
         "name": "BROOKS, ARMONI",
@@ -7309,13 +3473,13 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.2,
+        "projected": 3.0,
         "n_games": 5,
         "recent_values": [
-          3.0,
           1.0,
           2.0,
           5.0,
+          2.0,
           2.0
         ],
         "stat_key": "totalRebounds",
@@ -7326,14 +3490,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.6,
+        "projected": 1.9,
         "n_games": 5,
         "recent_values": [
-          0.0,
           2.0,
           0.0,
           2.0,
-          1.0
+          1.0,
+          2.0
         ],
         "stat_key": "assistances",
         "name": "BROOKS, ARMONI",
@@ -7343,14 +3507,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.9,
+        "projected": 11.0,
         "n_games": 5,
         "recent_values": [
-          17.0,
           7.0,
           15.0,
           15.0,
-          5.0
+          5.0,
+          13.0
         ],
         "stat_key": "points",
         "name": "TAYLOR, KAMERON",
@@ -7360,14 +3524,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 4.1,
+        "projected": 4.2,
         "n_games": 5,
         "recent_values": [
-          5.0,
           1.0,
           5.0,
           5.0,
-          4.0
+          4.0,
+          5.0
         ],
         "stat_key": "totalRebounds",
         "name": "TAYLOR, KAMERON",
@@ -7377,14 +3541,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 2.2,
+        "projected": 1.7,
         "n_games": 5,
         "recent_values": [
-          4.0,
           2.0,
           1.0,
           3.0,
-          1.0
+          1.0,
+          0.0
         ],
         "stat_key": "assistances",
         "name": "TAYLOR, KAMERON",
@@ -7394,14 +3558,59 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.7,
+        "projected": 10.5,
+        "n_games": 3,
+        "recent_values": [
+          11.0,
+          8.0,
+          11.0
+        ],
+        "stat_key": "points",
+        "name": "MIROTIC, NIKOLA",
+        "player_code": "000796"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 4.0,
+        "n_games": 3,
+        "recent_values": [
+          4.0,
+          3.0,
+          5.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "MIROTIC, NIKOLA",
+        "player_code": "000796"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 1.5,
+        "n_games": 3,
+        "recent_values": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "stat_key": "assistances",
+        "name": "MIROTIC, NIKOLA",
+        "player_code": "000796"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 9.6,
         "n_games": 5,
         "recent_values": [
-          14.0,
           11.0,
           0.0,
           20.0,
-          13.0
+          13.0,
+          2.0
         ],
         "stat_key": "points",
         "name": "SAKO, NEAL",
@@ -7411,14 +3620,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 6.8,
+        "projected": 6.3,
         "n_games": 5,
         "recent_values": [
-          5.0,
           7.0,
           11.0,
           11.0,
-          7.0
+          7.0,
+          5.0
         ],
         "stat_key": "totalRebounds",
         "name": "SAKO, NEAL",
@@ -7432,56 +3641,14 @@
         "n_games": 5,
         "recent_values": [
           1.0,
-          1.0,
           2.0,
           0.0,
-          2.0
+          2.0,
+          1.0
         ],
         "stat_key": "assistances",
         "name": "SAKO, NEAL",
         "player_code": "010545"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.3,
-        "n_games": 2,
-        "recent_values": [
-          11.0,
-          8.0
-        ],
-        "stat_key": "points",
-        "name": "MIROTIC, NIKOLA",
-        "player_code": "000796"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.8,
-        "n_games": 2,
-        "recent_values": [
-          4.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MIROTIC, NIKOLA",
-        "player_code": "000796"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.5,
-        "n_games": 2,
-        "recent_values": [
-          0.0,
-          0.0
-        ],
-        "stat_key": "assistances",
-        "name": "MIROTIC, NIKOLA",
-        "player_code": "000796"
       }
     ],
     "away_props": [
@@ -7489,14 +3656,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 13.8,
+        "projected": 13.2,
         "n_games": 5,
         "recent_values": [
-          7.0,
           18.0,
           21.0,
           31.0,
-          2.0
+          2.0,
+          10.0
         ],
         "stat_key": "points",
         "name": "CARTER, TYSON",
@@ -7509,11 +3676,11 @@
         "projected": 2.0,
         "n_games": 5,
         "recent_values": [
-          1.0,
           0.0,
           0.0,
           0.0,
-          2.0
+          2.0,
+          1.0
         ],
         "stat_key": "totalRebounds",
         "name": "CARTER, TYSON",
@@ -7523,14 +3690,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 3.2,
+        "projected": 2.9,
         "n_games": 5,
         "recent_values": [
-          2.0,
           3.0,
           4.0,
           5.0,
-          3.0
+          3.0,
+          2.0
         ],
         "stat_key": "assistances",
         "name": "CARTER, TYSON",
@@ -7540,13 +3707,106 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.8,
+        "projected": 13.7,
+        "n_games": 4,
+        "recent_values": [
+          2.0,
+          16.0,
+          17.0,
+          21.0
+        ],
+        "stat_key": "points",
+        "name": "BUTLER, JARED",
+        "player_code": "014163"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.1,
+        "n_games": 4,
+        "recent_values": [
+          2.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "BUTLER, JARED",
+        "player_code": "014163"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.9,
+        "n_games": 4,
+        "recent_values": [
+          3.0,
+          6.0,
+          3.0,
+          2.0
+        ],
+        "stat_key": "assistances",
+        "name": "BUTLER, JARED",
+        "player_code": "014163"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 11.9,
+        "n_games": 3,
+        "recent_values": [
+          3.0,
+          20.0,
+          13.0
+        ],
+        "stat_key": "points",
+        "name": "MONEKE, CHIMA",
+        "player_code": "012201"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.5,
+        "n_games": 3,
+        "recent_values": [
+          5.0,
+          3.0,
+          2.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "MONEKE, CHIMA",
+        "player_code": "012201"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.0,
+        "n_games": 3,
+        "recent_values": [
+          3.0,
+          1.0,
+          1.0
+        ],
+        "stat_key": "assistances",
+        "name": "MONEKE, CHIMA",
+        "player_code": "012201"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 11.5,
         "n_games": 5,
         "recent_values": [
-          18.0,
           12.0,
           9.0,
           13.0,
+          12.0,
           12.0
         ],
         "stat_key": "points",
@@ -7557,14 +3817,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 5.6,
+        "projected": 5.2,
         "n_games": 5,
         "recent_values": [
-          13.0,
           4.0,
           5.0,
           6.0,
-          7.0
+          7.0,
+          6.0
         ],
         "stat_key": "totalRebounds",
         "name": "NWORA, JORDAN",
@@ -7577,9 +3837,9 @@
         "projected": 1.5,
         "n_games": 5,
         "recent_values": [
-          2.0,
           1.0,
           0.0,
+          1.0,
           1.0,
           1.0
         ],
@@ -7591,107 +3851,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.3,
-        "n_games": 4,
-        "recent_values": [
-          4.0,
-          2.0,
-          16.0,
-          17.0
-        ],
-        "stat_key": "points",
-        "name": "BUTLER, JARED",
-        "player_code": "014163"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.0,
-        "n_games": 4,
-        "recent_values": [
-          1.0,
-          2.0,
-          0.0,
-          0.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BUTLER, JARED",
-        "player_code": "014163"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.2,
-        "n_games": 4,
-        "recent_values": [
-          2.0,
-          3.0,
-          6.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "BUTLER, JARED",
-        "player_code": "014163"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.5,
-        "n_games": 3,
-        "recent_values": [
-          2.0,
-          3.0,
-          20.0
-        ],
-        "stat_key": "points",
-        "name": "MONEKE, CHIMA",
-        "player_code": "012201"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.3,
-        "n_games": 3,
-        "recent_values": [
-          7.0,
-          5.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MONEKE, CHIMA",
-        "player_code": "012201"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.1,
-        "n_games": 3,
-        "recent_values": [
-          1.0,
-          3.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "MONEKE, CHIMA",
-        "player_code": "012201"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.1,
+        "projected": 9.0,
         "n_games": 5,
         "recent_values": [
-          6.0,
           4.0,
           8.0,
           11.0,
-          8.0
+          8.0,
+          7.0
         ],
         "stat_key": "points",
         "name": "KOLOKO, CHRISTIAN",
@@ -7704,10 +3871,10 @@
         "projected": 5.0,
         "n_games": 5,
         "recent_values": [
-          3.0,
           2.0,
           9.0,
           7.0,
+          5.0,
           5.0
         ],
         "stat_key": "totalRebounds",
@@ -7718,23 +3885,23 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.1,
+        "projected": 1.5,
         "n_games": 5,
         "recent_values": [
-          0.0,
           2.0,
           0.0,
           0.0,
-          0.0
+          0.0,
+          2.0
         ],
         "stat_key": "assistances",
         "name": "KOLOKO, CHRISTIAN",
         "player_code": "015396"
       }
     ],
-    "exp_home": 92.9,
-    "exp_away": 81.9,
-    "exp_total": 174.8,
+    "exp_home": 93.2,
+    "exp_away": 82.9,
+    "exp_total": 176.1,
     "total_std": 12.7
   },
   {
@@ -7747,40 +3914,40 @@
     "home_tv_code": "MIL",
     "away_tv_code": "BAY",
     "home_form": {
-      "avg_scored": 84.0,
-      "avg_allowed": 81.6,
+      "avg_scored": 86.0,
+      "avg_allowed": 79.6,
       "n_games": 5,
       "scored_list": [
-        73.0,
         83.0,
         91.0,
         78.0,
-        95.0
+        95.0,
+        83.0
       ],
       "allowed_list": [
-        84.0,
         86.0,
         77.0,
         70.0,
-        91.0
+        91.0,
+        74.0
       ]
     },
     "away_form": {
-      "avg_scored": 95.8,
-      "avg_allowed": 96.4,
+      "avg_scored": 91.4,
+      "avg_allowed": 94.8,
       "n_games": 5,
       "scored_list": [
-        99.0,
         87.0,
         114.0,
         100.0,
-        79.0
+        79.0,
+        77.0
       ],
       "allowed_list": [
-        95.0,
         102.0,
         117.0,
         81.0,
+        87.0,
         87.0
       ]
     },
@@ -7789,64 +3956,16 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 13.8,
-        "n_games": 4,
+        "projected": 16.1,
+        "n_games": 5,
         "recent_values": [
-          16.0,
-          12.0,
-          15.0,
+          5.0,
+          10.0,
+          22.0,
+          29.0,
           19.0
         ],
         "stat_key": "points",
-        "name": "BOLMARO, LEANDRO",
-        "player_code": "008985"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.8,
-        "n_games": 4,
-        "recent_values": [
-          5.0,
-          2.0,
-          1.0,
-          1.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BOLMARO, LEANDRO",
-        "player_code": "008985"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.6,
-        "n_games": 4,
-        "recent_values": [
-          3.0,
-          2.0,
-          0.0,
-          5.0
-        ],
-        "stat_key": "assistances",
-        "name": "BOLMARO, LEANDRO",
-        "player_code": "008985"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 15.2,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          5.0,
-          10.0,
-          22.0,
-          29.0
-        ],
-        "stat_key": "points",
         "name": "WRIGHT, MOSES",
         "player_code": "012878"
       },
@@ -7854,312 +3973,24 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 5.9,
+        "projected": 6.0,
         "n_games": 5,
         "recent_values": [
-          4.0,
           3.0,
           5.0,
           11.0,
-          8.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "WRIGHT, MOSES",
-        "player_code": "012878"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.9,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          2.0,
-          1.0,
-          2.0,
-          2.0
-        ],
-        "stat_key": "assistances",
-        "name": "WRIGHT, MOSES",
-        "player_code": "012878"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.9,
-        "n_games": 5,
-        "recent_values": [
-          9.0,
-          20.0,
-          5.0,
-          16.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "GUDURIC, MARKO",
-        "player_code": "004004"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.8,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          4.0,
-          3.0,
-          1.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "GUDURIC, MARKO",
-        "player_code": "004004"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.7,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          2.0,
-          2.0,
-          4.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "GUDURIC, MARKO",
-        "player_code": "004004"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.4,
-        "n_games": 5,
-        "recent_values": [
-          9.0,
-          10.0,
-          3.0,
-          0.0,
-          17.0
-        ],
-        "stat_key": "points",
-        "name": "COLE, RJ",
-        "player_code": "013929"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.9,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          1.0,
-          3.0,
-          0.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "COLE, RJ",
-        "player_code": "013929"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.9,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          1.0,
-          4.0,
-          2.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "COLE, RJ",
-        "player_code": "013929"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 8.8,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
           8.0,
-          12.0,
-          4.0,
-          9.0
-        ],
-        "stat_key": "points",
-        "name": "THOMPSON, DARIUS",
-        "player_code": "011078"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.6,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          3.0,
-          1.0,
-          1.0,
-          2.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "THOMPSON, DARIUS",
-        "player_code": "011078"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.6,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          4.0,
-          8.0,
-          1.0,
-          6.0
-        ],
-        "stat_key": "assistances",
-        "name": "THOMPSON, DARIUS",
-        "player_code": "011078"
-      }
-    ],
-    "away_props": [
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 15.4,
-        "n_games": 4,
-        "recent_values": [
-          13.0,
-          27.0,
-          23.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "WASHINGTON, DUANE",
-        "player_code": "013370"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.0,
-        "n_games": 4,
-        "recent_values": [
-          4.0,
-          2.0,
-          7.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "WASHINGTON, DUANE",
-        "player_code": "013370"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.9,
-        "n_games": 4,
-        "recent_values": [
-          2.0,
-          4.0,
-          2.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "WASHINGTON, DUANE",
-        "player_code": "013370"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.1,
-        "n_games": 5,
-        "recent_values": [
-          13.0,
-          6.0,
-          33.0,
-          15.0,
           7.0
         ],
-        "stat_key": "points",
-        "name": "THIEMANN, JOHANNES",
-        "player_code": "003958"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.2,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          5.0,
-          3.0,
-          4.0,
-          1.0
-        ],
         "stat_key": "totalRebounds",
-        "name": "THIEMANN, JOHANNES",
-        "player_code": "003958"
+        "name": "WRIGHT, MOSES",
+        "player_code": "012878"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 2.2,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          3.0,
-          2.0,
-          2.0,
-          1.0
-        ],
-        "stat_key": "assistances",
-        "name": "THIEMANN, JOHANNES",
-        "player_code": "003958"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 11.6,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          22.0,
-          16.0,
-          6.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "OBST, ANDREAS",
-        "player_code": "004508"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.3,
+        "projected": 1.7,
         "n_games": 5,
         "recent_values": [
           2.0,
@@ -8168,6 +3999,294 @@
           2.0,
           0.0
         ],
+        "stat_key": "assistances",
+        "name": "WRIGHT, MOSES",
+        "player_code": "012878"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 12.8,
+        "n_games": 4,
+        "recent_values": [
+          12.0,
+          15.0,
+          19.0,
+          11.0
+        ],
+        "stat_key": "points",
+        "name": "BOLMARO, LEANDRO",
+        "player_code": "008985"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.4,
+        "n_games": 4,
+        "recent_values": [
+          2.0,
+          1.0,
+          1.0,
+          6.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "BOLMARO, LEANDRO",
+        "player_code": "008985"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.2,
+        "n_games": 4,
+        "recent_values": [
+          2.0,
+          0.0,
+          5.0,
+          1.0
+        ],
+        "stat_key": "assistances",
+        "name": "BOLMARO, LEANDRO",
+        "player_code": "008985"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 12.6,
+        "n_games": 5,
+        "recent_values": [
+          20.0,
+          5.0,
+          16.0,
+          12.0,
+          15.0
+        ],
+        "stat_key": "points",
+        "name": "GUDURIC, MARKO",
+        "player_code": "004004"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.9,
+        "n_games": 5,
+        "recent_values": [
+          4.0,
+          3.0,
+          1.0,
+          2.0,
+          2.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "GUDURIC, MARKO",
+        "player_code": "004004"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.0,
+        "n_games": 5,
+        "recent_values": [
+          2.0,
+          2.0,
+          4.0,
+          3.0,
+          4.0
+        ],
+        "stat_key": "assistances",
+        "name": "GUDURIC, MARKO",
+        "player_code": "004004"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 10.0,
+        "n_games": 5,
+        "recent_values": [
+          8.0,
+          12.0,
+          4.0,
+          9.0,
+          12.0
+        ],
+        "stat_key": "points",
+        "name": "THOMPSON, DARIUS",
+        "player_code": "011078"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.6,
+        "n_games": 5,
+        "recent_values": [
+          3.0,
+          1.0,
+          1.0,
+          2.0,
+          2.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "THOMPSON, DARIUS",
+        "player_code": "011078"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.4,
+        "n_games": 5,
+        "recent_values": [
+          4.0,
+          8.0,
+          1.0,
+          6.0,
+          2.0
+        ],
+        "stat_key": "assistances",
+        "name": "THOMPSON, DARIUS",
+        "player_code": "011078"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 9.3,
+        "n_games": 5,
+        "recent_values": [
+          11.0,
+          9.0,
+          6.0,
+          5.0,
+          11.0
+        ],
+        "stat_key": "points",
+        "name": "HALL, DEVON",
+        "player_code": "011205"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.1,
+        "n_games": 5,
+        "recent_values": [
+          0.0,
+          6.0,
+          3.0,
+          2.0,
+          2.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "HALL, DEVON",
+        "player_code": "011205"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 4.1,
+        "n_games": 5,
+        "recent_values": [
+          3.0,
+          3.0,
+          4.0,
+          4.0,
+          8.0
+        ],
+        "stat_key": "assistances",
+        "name": "HALL, DEVON",
+        "player_code": "011205"
+      }
+    ],
+    "away_props": [
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 13.5,
+        "n_games": 5,
+        "recent_values": [
+          13.0,
+          27.0,
+          23.0,
+          13.0,
+          7.0
+        ],
+        "stat_key": "points",
+        "name": "WASHINGTON, DUANE",
+        "player_code": "013370"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.8,
+        "n_games": 5,
+        "recent_values": [
+          4.0,
+          2.0,
+          7.0,
+          3.0,
+          3.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "WASHINGTON, DUANE",
+        "player_code": "013370"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.1,
+        "n_games": 5,
+        "recent_values": [
+          2.0,
+          4.0,
+          2.0,
+          4.0,
+          4.0
+        ],
+        "stat_key": "assistances",
+        "name": "WASHINGTON, DUANE",
+        "player_code": "013370"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 12.4,
+        "n_games": 5,
+        "recent_values": [
+          22.0,
+          16.0,
+          6.0,
+          12.0,
+          14.0
+        ],
+        "stat_key": "points",
+        "name": "OBST, ANDREAS",
+        "player_code": "004508"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.2,
+        "n_games": 5,
+        "recent_values": [
+          1.0,
+          2.0,
+          2.0,
+          0.0,
+          1.0
+        ],
         "stat_key": "totalRebounds",
         "name": "OBST, ANDREAS",
         "player_code": "004508"
@@ -8176,14 +4295,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 2.5,
+        "projected": 2.4,
         "n_games": 5,
         "recent_values": [
-          2.0,
           5.0,
           4.0,
           2.0,
-          1.0
+          1.0,
+          2.0
         ],
         "stat_key": "assistances",
         "name": "OBST, ANDREAS",
@@ -8193,14 +4312,65 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
+        "projected": 10.7,
+        "n_games": 5,
+        "recent_values": [
+          6.0,
+          33.0,
+          15.0,
+          7.0,
+          2.0
+        ],
+        "stat_key": "points",
+        "name": "THIEMANN, JOHANNES",
+        "player_code": "003958"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.3,
+        "n_games": 5,
+        "recent_values": [
+          5.0,
+          3.0,
+          4.0,
+          1.0,
+          3.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "THIEMANN, JOHANNES",
+        "player_code": "003958"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 1.7,
+        "n_games": 5,
+        "recent_values": [
+          3.0,
+          2.0,
+          2.0,
+          1.0,
+          0.0
+        ],
+        "stat_key": "assistances",
+        "name": "THIEMANN, JOHANNES",
+        "player_code": "003958"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
         "projected": 11.1,
         "n_games": 5,
         "recent_values": [
-          14.0,
           2.0,
           16.0,
           13.0,
-          10.0
+          10.0,
+          12.0
         ],
         "stat_key": "points",
         "name": "JESSUP, JUSTINIAN",
@@ -8210,14 +4380,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 2.2,
+        "projected": 2.7,
         "n_games": 5,
         "recent_values": [
-          5.0,
           0.0,
           1.0,
           0.0,
-          1.0
+          1.0,
+          5.0
         ],
         "stat_key": "totalRebounds",
         "name": "JESSUP, JUSTINIAN",
@@ -8227,14 +4397,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 2.3,
+        "projected": 2.1,
         "n_games": 5,
         "recent_values": [
-          1.0,
           0.0,
           3.0,
           2.0,
-          3.0
+          3.0,
+          1.0
         ],
         "stat_key": "assistances",
         "name": "JESSUP, JUSTINIAN",
@@ -8244,13 +4414,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 9.4,
-        "n_games": 4,
+        "projected": 9.2,
+        "n_games": 5,
         "recent_values": [
           12.0,
           16.0,
           8.0,
-          2.0
+          2.0,
+          8.0
         ],
         "stat_key": "points",
         "name": "DA SILVA, OSCAR",
@@ -8260,13 +4431,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 5.4,
-        "n_games": 4,
+        "projected": 5.2,
+        "n_games": 5,
         "recent_values": [
           7.0,
           12.0,
           5.0,
-          4.0
+          4.0,
+          5.0
         ],
         "stat_key": "totalRebounds",
         "name": "DA SILVA, OSCAR",
@@ -8277,21 +4449,22 @@
         "dist": "poisson",
         "std": null,
         "projected": 1.5,
-        "n_games": 4,
+        "n_games": 5,
         "recent_values": [
           0.0,
           0.0,
           3.0,
-          0.0
+          0.0,
+          1.0
         ],
         "stat_key": "assistances",
         "name": "DA SILVA, OSCAR",
         "player_code": "011244"
       }
     ],
-    "exp_home": 90.8,
-    "exp_away": 88.0,
-    "exp_total": 178.8,
+    "exp_home": 89.5,
+    "exp_away": 82.8,
+    "exp_total": 172.2,
     "total_std": 12.7
   },
   {
@@ -8304,41 +4477,41 @@
     "home_tv_code": "PBB",
     "away_tv_code": "RMB",
     "home_form": {
-      "avg_scored": 96.0,
-      "avg_allowed": 91.4,
+      "avg_scored": 94.4,
+      "avg_allowed": 88.8,
       "n_games": 5,
       "scored_list": [
-        95.0,
         111.0,
         89.0,
         97.0,
-        88.0
+        88.0,
+        87.0
       ],
       "allowed_list": [
-        90.0,
         109.0,
         86.0,
         96.0,
-        76.0
+        76.0,
+        77.0
       ]
     },
     "away_form": {
-      "avg_scored": 96.0,
-      "avg_allowed": 93.4,
+      "avg_scored": 91.4,
+      "avg_allowed": 85.8,
       "n_games": 5,
       "scored_list": [
-        112.0,
         105.0,
         79.0,
         76.0,
-        108.0
+        108.0,
+        89.0
       ],
       "allowed_list": [
-        115.0,
         84.0,
         83.0,
         92.0,
-        93.0
+        93.0,
+        77.0
       ]
     },
     "home_props": [
@@ -8346,69 +4519,18 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 15.7,
+        "projected": 15.3,
         "n_games": 5,
         "recent_values": [
-          28.0,
           11.0,
           25.0,
           18.0,
-          15.0
+          15.0,
+          19.0
         ],
         "stat_key": "points",
         "name": "HIFI, NADIR",
         "player_code": "012640"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.6,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          3.0,
-          3.0,
-          3.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "HIFI, NADIR",
-        "player_code": "012640"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.4,
-        "n_games": 5,
-        "recent_values": [
-          9.0,
-          4.0,
-          8.0,
-          5.0,
-          4.0
-        ],
-        "stat_key": "assistances",
-        "name": "HIFI, NADIR",
-        "player_code": "012640"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 13.4,
-        "n_games": 5,
-        "recent_values": [
-          14.0,
-          13.0,
-          5.0,
-          16.0,
-          21.0
-        ],
-        "stat_key": "points",
-        "name": "RHODEN, JARED",
-        "player_code": "014178"
       },
       {
         "label": "Rebounds",
@@ -8418,10 +4540,61 @@
         "n_games": 5,
         "recent_values": [
           3.0,
+          3.0,
+          3.0,
+          3.0,
+          1.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "HIFI, NADIR",
+        "player_code": "012640"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 5.3,
+        "n_games": 5,
+        "recent_values": [
+          4.0,
+          8.0,
+          5.0,
+          4.0,
+          11.0
+        ],
+        "stat_key": "assistances",
+        "name": "HIFI, NADIR",
+        "player_code": "012640"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 14.9,
+        "n_games": 5,
+        "recent_values": [
+          13.0,
+          5.0,
+          16.0,
+          21.0,
+          22.0
+        ],
+        "stat_key": "points",
+        "name": "RHODEN, JARED",
+        "player_code": "014178"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.3,
+        "n_games": 5,
+        "recent_values": [
           2.0,
           4.0,
           3.0,
-          1.0
+          1.0,
+          4.0
         ],
         "stat_key": "totalRebounds",
         "name": "RHODEN, JARED",
@@ -8431,14 +4604,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.3,
+        "projected": 1.6,
         "n_games": 5,
         "recent_values": [
           1.0,
+          0.0,
+          0.0,
           1.0,
-          0.0,
-          0.0,
-          1.0
+          2.0
         ],
         "stat_key": "assistances",
         "name": "RHODEN, JARED",
@@ -8448,13 +4621,13 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.9,
+        "projected": 11.8,
         "n_games": 4,
         "recent_values": [
-          13.0,
           19.0,
           8.0,
-          7.0
+          7.0,
+          16.0
         ],
         "stat_key": "points",
         "name": "WARREN, TJ",
@@ -8464,13 +4637,13 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.9,
+        "projected": 3.8,
         "n_games": 4,
         "recent_values": [
           5.0,
-          5.0,
           3.0,
-          3.0
+          3.0,
+          4.0
         ],
         "stat_key": "totalRebounds",
         "name": "WARREN, TJ",
@@ -8480,13 +4653,13 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.6,
+        "projected": 1.3,
         "n_games": 4,
         "recent_values": [
-          2.0,
           0.0,
           1.0,
-          1.0
+          1.0,
+          0.0
         ],
         "stat_key": "assistances",
         "name": "WARREN, TJ",
@@ -8496,13 +4669,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.2,
-        "n_games": 4,
+        "projected": 9.0,
+        "n_games": 5,
         "recent_values": [
           22.0,
           1.0,
           12.0,
-          12.0
+          12.0,
+          0.0
         ],
         "stat_key": "points",
         "name": "NTILIKINA, FRANK",
@@ -8512,12 +4686,13 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 2.3,
-        "n_games": 4,
+        "projected": 2.0,
+        "n_games": 5,
         "recent_values": [
           2.0,
           1.0,
           2.0,
+          0.0,
           0.0
         ],
         "stat_key": "totalRebounds",
@@ -8528,13 +4703,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 3.0,
-        "n_games": 4,
+        "projected": 2.6,
+        "n_games": 5,
         "recent_values": [
           3.0,
           2.0,
           4.0,
-          4.0
+          4.0,
+          1.0
         ],
         "stat_key": "assistances",
         "name": "NTILIKINA, FRANK",
@@ -8544,14 +4720,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 9.4,
+        "projected": 8.5,
         "n_games": 5,
         "recent_values": [
-          5.0,
           12.0,
           11.0,
           8.0,
-          7.0
+          7.0,
+          3.0
         ],
         "stat_key": "points",
         "name": "HERRERA, SEBASTIAN",
@@ -8564,11 +4740,11 @@
         "projected": 2.4,
         "n_games": 5,
         "recent_values": [
-          1.0,
           3.0,
           0.0,
           0.0,
-          3.0
+          3.0,
+          1.0
         ],
         "stat_key": "totalRebounds",
         "name": "HERRERA, SEBASTIAN",
@@ -8581,8 +4757,8 @@
         "projected": 1.9,
         "n_games": 5,
         "recent_values": [
-          0.0,
           6.0,
+          1.0,
           1.0,
           1.0,
           1.0
@@ -8642,14 +4818,65 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 13.4,
+        "projected": 12.7,
         "n_games": 5,
         "recent_values": [
-          27.0,
+          22.0,
+          8.0,
+          7.0,
+          14.0,
+          17.0
+        ],
+        "stat_key": "points",
+        "name": "LUWAWU-CABARROT, TIMOTHE",
+        "player_code": "012080"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.4,
+        "n_games": 5,
+        "recent_values": [
+          1.0,
+          2.0,
+          2.0,
+          4.0,
+          4.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "LUWAWU-CABARROT, TIMOTHE",
+        "player_code": "012080"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 1.7,
+        "n_games": 5,
+        "recent_values": [
+          0.0,
+          0.0,
+          2.0,
+          1.0,
+          2.0
+        ],
+        "stat_key": "assistances",
+        "name": "LUWAWU-CABARROT, TIMOTHE",
+        "player_code": "012080"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 12.9,
+        "n_games": 5,
+        "recent_values": [
           11.0,
           13.0,
           6.0,
-          20.0
+          20.0,
+          16.0
         ],
         "stat_key": "points",
         "name": "FELIZ, ANDRES",
@@ -8659,11 +4886,11 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 4.3,
+        "projected": 4.6,
         "n_games": 5,
         "recent_values": [
-          2.0,
           4.0,
+          5.0,
           5.0,
           5.0,
           5.0
@@ -8676,14 +4903,14 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 3.1,
+        "projected": 3.0,
         "n_games": 5,
         "recent_values": [
-          6.0,
           7.0,
           2.0,
           3.0,
-          2.0
+          2.0,
+          4.0
         ],
         "stat_key": "assistances",
         "name": "FELIZ, ANDRES",
@@ -8693,159 +4920,108 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.1,
+        "projected": 9.4,
         "n_games": 5,
         "recent_values": [
-          4.0,
-          22.0,
+          19.0,
+          0.0,
+          3.0,
           8.0,
-          7.0,
-          14.0
+          12.0
         ],
         "stat_key": "points",
-        "name": "LUWAWU-CABARROT, TIMOTHE",
-        "player_code": "012080"
+        "name": "PROCIDA, GABRIELE",
+        "player_code": "008384"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 2.9,
+        "projected": 3.4,
         "n_games": 5,
         "recent_values": [
+          4.0,
           0.0,
           1.0,
           2.0,
-          2.0,
-          4.0
+          6.0
         ],
         "stat_key": "totalRebounds",
-        "name": "LUWAWU-CABARROT, TIMOTHE",
-        "player_code": "012080"
+        "name": "PROCIDA, GABRIELE",
+        "player_code": "008384"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.5,
+        "projected": 0.9,
         "n_games": 5,
         "recent_values": [
-          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "stat_key": "assistances",
+        "name": "PROCIDA, GABRIELE",
+        "player_code": "008384"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 8.0,
+        "n_games": 5,
+        "recent_values": [
+          13.0,
+          16.0,
+          2.0,
+          2.0,
+          5.0
+        ],
+        "stat_key": "points",
+        "name": "SMITH JR, NICK",
+        "player_code": "015244"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.4,
+        "n_games": 5,
+        "recent_values": [
+          3.0,
+          3.0,
+          0.0,
+          0.0,
+          2.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "SMITH JR, NICK",
+        "player_code": "015244"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 1.7,
+        "n_games": 5,
+        "recent_values": [
+          4.0,
           0.0,
           0.0,
           2.0,
           1.0
         ],
         "stat_key": "assistances",
-        "name": "LUWAWU-CABARROT, TIMOTHE",
-        "player_code": "012080"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.4,
-        "n_games": 5,
-        "recent_values": [
-          23.0,
-          8.0,
-          7.0,
-          5.0,
-          7.0
-        ],
-        "stat_key": "points",
-        "name": "ABALDE, ALBERTO",
-        "player_code": "003733"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.2,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          2.0,
-          5.0,
-          0.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "ABALDE, ALBERTO",
-        "player_code": "003733"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.3,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          1.0,
-          0.0,
-          2.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "ABALDE, ALBERTO",
-        "player_code": "003733"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 9.4,
-        "n_games": 5,
-        "recent_values": [
-          13.0,
-          4.0,
-          5.0,
-          2.0,
-          16.0
-        ],
-        "stat_key": "points",
-        "name": "TAVARES, WALTER",
-        "player_code": "005791"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 5.3,
-        "n_games": 5,
-        "recent_values": [
-          6.0,
-          3.0,
-          8.0,
-          4.0,
-          8.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "TAVARES, WALTER",
-        "player_code": "005791"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.6,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          1.0,
-          0.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "TAVARES, WALTER",
-        "player_code": "005791"
+        "name": "SMITH JR, NICK",
+        "player_code": "015244"
       }
     ],
-    "exp_home": 95.0,
-    "exp_away": 93.2,
-    "exp_total": 188.2,
+    "exp_home": 89.1,
+    "exp_away": 88.6,
+    "exp_total": 177.7,
     "total_std": 12.7
   },
   {
@@ -9402,7 +5578,7 @@
     ],
     "exp_home": 81.0,
     "exp_away": 80.3,
-    "exp_total": 161.3,
+    "exp_total": 161.2,
     "total_std": 12.7
   },
   {
@@ -9966,8 +6142,8 @@
         "player_code": "012610"
       }
     ],
-    "exp_home": 81.3,
-    "exp_away": 88.7,
+    "exp_home": 81.2,
+    "exp_away": 88.6,
     "exp_total": 169.9,
     "total_std": 12.7
   },
@@ -9981,41 +6157,41 @@
     "home_tv_code": "VIR",
     "away_tv_code": "MTA",
     "home_form": {
-      "avg_scored": 89.0,
-      "avg_allowed": 90.2,
+      "avg_scored": 90.6,
+      "avg_allowed": 89.4,
       "n_games": 5,
       "scored_list": [
-        75.0,
         91.0,
         84.0,
         87.0,
-        108.0
+        108.0,
+        83.0
       ],
       "allowed_list": [
-        93.0,
         103.0,
         79.0,
         92.0,
-        84.0
+        84.0,
+        89.0
       ]
     },
     "away_form": {
-      "avg_scored": 80.6,
-      "avg_allowed": 83.4,
+      "avg_scored": 80.0,
+      "avg_allowed": 83.6,
       "n_games": 5,
       "scored_list": [
-        67.0,
         80.0,
         95.0,
         74.0,
-        87.0
+        87.0,
+        64.0
       ],
       "allowed_list": [
-        88.0,
         73.0,
         97.0,
         80.0,
-        79.0
+        79.0,
+        89.0
       ]
     },
     "home_props": [
@@ -10023,14 +6199,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 12.0,
+        "projected": 13.3,
         "n_games": 5,
         "recent_values": [
-          19.0,
           10.0,
           15.0,
           9.0,
-          13.0
+          13.0,
+          21.0
         ],
         "stat_key": "points",
         "name": "DIARRA, ALIOU",
@@ -10040,14 +6216,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 6.4,
+        "projected": 6.5,
         "n_games": 5,
         "recent_values": [
-          7.0,
           6.0,
           9.0,
           7.0,
-          9.0
+          9.0,
+          8.0
         ],
         "stat_key": "totalRebounds",
         "name": "DIARRA, ALIOU",
@@ -10057,12 +6233,12 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.6,
+        "projected": 1.5,
         "n_games": 5,
         "recent_values": [
-          3.0,
           1.0,
           0.0,
+          1.0,
           1.0,
           1.0
         ],
@@ -10074,18 +6250,111 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.9,
+        "projected": 11.1,
+        "n_games": 2,
+        "recent_values": [
+          10.0,
+          12.0
+        ],
+        "stat_key": "points",
+        "name": "KLINTMAN, BO",
+        "player_code": "014738"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 4.8,
+        "n_games": 2,
+        "recent_values": [
+          2.0,
+          9.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "KLINTMAN, BO",
+        "player_code": "014738"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.5,
+        "n_games": 2,
+        "recent_values": [
+          2.0,
+          3.0
+        ],
+        "stat_key": "assistances",
+        "name": "KLINTMAN, BO",
+        "player_code": "014738"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 10.7,
         "n_games": 5,
         "recent_values": [
-          12.0,
           9.0,
           10.0,
           12.0,
-          11.0
+          11.0,
+          10.0
         ],
         "stat_key": "points",
         "name": "FRAZIER, TRENT",
         "player_code": "015029"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.1,
+        "n_games": 5,
+        "recent_values": [
+          1.0,
+          0.0,
+          1.0,
+          3.0,
+          0.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "FRAZIER, TRENT",
+        "player_code": "015029"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.4,
+        "n_games": 5,
+        "recent_values": [
+          10.0,
+          1.0,
+          3.0,
+          6.0,
+          2.0
+        ],
+        "stat_key": "assistances",
+        "name": "FRAZIER, TRENT",
+        "player_code": "015029"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 10.3,
+        "n_games": 5,
+        "recent_values": [
+          15.0,
+          0.0,
+          8.0,
+          15.0,
+          10.0
+        ],
+        "stat_key": "points",
+        "name": "ALSTON JR. , DERRICK",
+        "player_code": "014005"
       },
       {
         "label": "Rebounds",
@@ -10094,45 +6363,45 @@
         "projected": 2.5,
         "n_games": 5,
         "recent_values": [
-          2.0,
+          1.0,
           1.0,
           0.0,
-          1.0,
-          3.0
+          3.0,
+          2.0
         ],
         "stat_key": "totalRebounds",
-        "name": "FRAZIER, TRENT",
-        "player_code": "015029"
+        "name": "ALSTON JR. , DERRICK",
+        "player_code": "014005"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 3.8,
+        "projected": 1.5,
         "n_games": 5,
         "recent_values": [
-          3.0,
-          10.0,
+          2.0,
           1.0,
-          3.0,
-          6.0
+          0.0,
+          2.0,
+          0.0
         ],
         "stat_key": "assistances",
-        "name": "FRAZIER, TRENT",
-        "player_code": "015029"
+        "name": "ALSTON JR. , DERRICK",
+        "player_code": "014005"
       },
       {
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.9,
+        "projected": 9.5,
         "n_games": 5,
         "recent_values": [
-          4.0,
           11.0,
           8.0,
           13.0,
-          13.0
+          13.0,
+          2.0
         ],
         "stat_key": "points",
         "name": "CARR, MARCUS",
@@ -10142,14 +6411,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 2.8,
+        "projected": 2.4,
         "n_games": 5,
         "recent_values": [
-          1.0,
           2.0,
           1.0,
           2.0,
-          3.0
+          3.0,
+          0.0
         ],
         "stat_key": "totalRebounds",
         "name": "CARR, MARCUS",
@@ -10159,114 +6428,18 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 3.6,
+        "projected": 2.9,
         "n_games": 5,
         "recent_values": [
-          3.0,
           6.0,
           7.0,
           1.0,
-          5.0
-        ],
-        "stat_key": "assistances",
-        "name": "CARR, MARCUS",
-        "player_code": "012707"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.5,
-        "n_games": 3,
-        "recent_values": [
-          7.0,
-          10.0,
-          12.0
-        ],
-        "stat_key": "points",
-        "name": "KLINTMAN, BO",
-        "player_code": "014738"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.6,
-        "n_games": 3,
-        "recent_values": [
-          3.0,
-          2.0,
-          9.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "KLINTMAN, BO",
-        "player_code": "014738"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.3,
-        "n_games": 3,
-        "recent_values": [
-          1.0,
-          2.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "KLINTMAN, BO",
-        "player_code": "014738"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.0,
-        "n_games": 5,
-        "recent_values": [
-          15.0,
-          7.0,
-          9.0,
-          4.0,
-          13.0
-        ],
-        "stat_key": "points",
-        "name": "MOORE, WENDELL",
-        "player_code": "014737"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.4,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          0.0,
-          7.0,
-          6.0,
-          4.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "MOORE, WENDELL",
-        "player_code": "014737"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.2,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          1.0,
-          3.0,
           5.0,
           0.0
         ],
         "stat_key": "assistances",
-        "name": "MOORE, WENDELL",
-        "player_code": "014737"
+        "name": "CARR, MARCUS",
+        "player_code": "012707"
       }
     ],
     "away_props": [
@@ -10274,18 +6447,18 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 12.3,
+        "projected": 11.5,
         "n_games": 5,
         "recent_values": [
-          10.0,
-          10.0,
-          12.0,
-          17.0,
-          13.0
+          14.0,
+          15.0,
+          8.0,
+          13.0,
+          11.0
         ],
         "stat_key": "points",
-        "name": "MADAR, YAM",
-        "player_code": "011052"
+        "name": "CLARK III, JIMMY",
+        "player_code": "013699"
       },
       {
         "label": "Rebounds",
@@ -10294,66 +6467,66 @@
         "projected": 2.8,
         "n_games": 5,
         "recent_values": [
-          4.0,
+          3.0,
+          5.0,
           1.0,
-          1.0,
-          4.0,
+          2.0,
           1.0
         ],
         "stat_key": "totalRebounds",
-        "name": "MADAR, YAM",
-        "player_code": "011052"
+        "name": "CLARK III, JIMMY",
+        "player_code": "013699"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 3.5,
+        "projected": 3.1,
         "n_games": 5,
         "recent_values": [
           4.0,
           7.0,
-          6.0,
-          5.0,
-          1.0
+          4.0,
+          1.0,
+          3.0
         ],
         "stat_key": "assistances",
-        "name": "MADAR, YAM",
-        "player_code": "011052"
+        "name": "CLARK III, JIMMY",
+        "player_code": "013699"
       },
       {
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 11.5,
+        "projected": 10.4,
         "n_games": 5,
         "recent_values": [
-          8.0,
-          14.0,
-          15.0,
-          8.0,
-          13.0
+          10.0,
+          12.0,
+          17.0,
+          13.0,
+          3.0
         ],
         "stat_key": "points",
-        "name": "CLARK III, JIMMY",
-        "player_code": "013699"
+        "name": "MADAR, YAM",
+        "player_code": "011052"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.0,
+        "projected": 2.7,
         "n_games": 5,
         "recent_values": [
           1.0,
-          3.0,
-          5.0,
+          1.0,
+          4.0,
           1.0,
           2.0
         ],
         "stat_key": "totalRebounds",
-        "name": "CLARK III, JIMMY",
-        "player_code": "013699"
+        "name": "MADAR, YAM",
+        "player_code": "011052"
       },
       {
         "label": "Assists",
@@ -10362,77 +6535,78 @@
         "projected": 3.3,
         "n_games": 5,
         "recent_values": [
-          6.0,
-          4.0,
           7.0,
-          4.0,
-          1.0
+          6.0,
+          5.0,
+          1.0,
+          3.0
         ],
         "stat_key": "assistances",
-        "name": "CLARK III, JIMMY",
-        "player_code": "013699"
+        "name": "MADAR, YAM",
+        "player_code": "011052"
       },
       {
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.5,
+        "projected": 11.8,
         "n_games": 5,
         "recent_values": [
+          9.0,
           6.0,
-          5.0,
-          18.0,
           7.0,
-          12.0
+          17.0,
+          16.0
         ],
         "stat_key": "points",
-        "name": "WALLACE, KEATON",
-        "player_code": "015085"
+        "name": "SORKIN, ROMAN",
+        "player_code": "011219"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.4,
+        "projected": 3.5,
         "n_games": 5,
         "recent_values": [
           2.0,
-          3.0,
+          7.0,
           2.0,
-          2.0,
-          5.0
+          5.0,
+          1.0
         ],
         "stat_key": "totalRebounds",
-        "name": "WALLACE, KEATON",
-        "player_code": "015085"
+        "name": "SORKIN, ROMAN",
+        "player_code": "011219"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 2.4,
+        "projected": 1.5,
         "n_games": 5,
         "recent_values": [
-          2.0,
-          3.0,
-          2.0,
           0.0,
-          4.0
+          0.0,
+          0.0,
+          1.0,
+          2.0
         ],
         "stat_key": "assistances",
-        "name": "WALLACE, KEATON",
-        "player_code": "015085"
+        "name": "SORKIN, ROMAN",
+        "player_code": "011219"
       },
       {
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.2,
-        "n_games": 3,
+        "projected": 10.0,
+        "n_games": 4,
         "recent_values": [
           5.0,
           12.0,
-          10.0
+          10.0,
+          9.0
         ],
         "stat_key": "points",
         "name": "BALDWIN, KAMAR",
@@ -10442,12 +6616,13 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.0,
-        "n_games": 3,
+        "projected": 2.5,
+        "n_games": 4,
         "recent_values": [
           2.0,
           2.0,
-          2.0
+          2.0,
+          0.0
         ],
         "stat_key": "totalRebounds",
         "name": "BALDWIN, KAMAR",
@@ -10457,12 +6632,13 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 2.7,
-        "n_games": 3,
+        "projected": 2.3,
+        "n_games": 4,
         "recent_values": [
           2.0,
           2.0,
-          4.0
+          4.0,
+          1.0
         ],
         "stat_key": "assistances",
         "name": "BALDWIN, KAMAR",
@@ -10472,57 +6648,57 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 8.5,
+        "projected": 9.1,
         "n_games": 5,
         "recent_values": [
-          8.0,
-          14.0,
-          10.0,
-          0.0,
-          7.0
+          5.0,
+          18.0,
+          7.0,
+          12.0,
+          2.0
         ],
         "stat_key": "points",
-        "name": "COLSON, BONZIE",
-        "player_code": "009783"
+        "name": "WALLACE, KEATON",
+        "player_code": "015085"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.7,
+        "projected": 2.9,
         "n_games": 5,
         "recent_values": [
           3.0,
+          2.0,
+          2.0,
           5.0,
-          6.0,
-          3.0,
-          2.0
+          0.0
         ],
         "stat_key": "totalRebounds",
-        "name": "COLSON, BONZIE",
-        "player_code": "009783"
+        "name": "WALLACE, KEATON",
+        "player_code": "015085"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.1,
+        "projected": 2.1,
         "n_games": 5,
         "recent_values": [
+          3.0,
+          2.0,
           0.0,
-          0.0,
-          0.0,
-          0.0,
+          4.0,
           1.0
         ],
         "stat_key": "assistances",
-        "name": "COLSON, BONZIE",
-        "player_code": "009783"
+        "name": "WALLACE, KEATON",
+        "player_code": "015085"
       }
     ],
     "exp_home": 87.6,
-    "exp_away": 85.0,
-    "exp_total": 172.6,
+    "exp_away": 82.0,
+    "exp_total": 169.6,
     "total_std": 12.7
   },
   {
@@ -10535,41 +6711,41 @@
     "home_tv_code": "PAR",
     "away_tv_code": "BAR",
     "home_form": {
-      "avg_scored": 81.4,
-      "avg_allowed": 73.4,
+      "avg_scored": 81.6,
+      "avg_allowed": 76.6,
       "n_games": 5,
       "scored_list": [
-        88.0,
         80.0,
         64.0,
         91.0,
-        84.0
+        84.0,
+        89.0
       ],
       "allowed_list": [
-        67.0,
         66.0,
         76.0,
         87.0,
-        71.0
+        71.0,
+        83.0
       ]
     },
     "away_form": {
-      "avg_scored": 86.4,
-      "avg_allowed": 87.8,
+      "avg_scored": 83.2,
+      "avg_allowed": 87.6,
       "n_games": 5,
       "scored_list": [
-        93.0,
         76.0,
         86.0,
         100.0,
+        77.0,
         77.0
       ],
       "allowed_list": [
-        90.0,
         74.0,
         89.0,
         103.0,
-        83.0
+        83.0,
+        89.0
       ]
     },
     "home_props": [
@@ -10577,110 +6753,63 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 15.8,
+        "projected": 17.1,
         "n_games": 5,
         "recent_values": [
-          7.0,
           16.0,
           21.0,
           21.0,
-          21.0
+          21.0,
+          22.0
         ],
         "stat_key": "points",
         "name": "JONES, CARLIK",
         "player_code": "013369"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.7,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          4.0,
-          2.0,
-          3.0,
-          5.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "JONES, CARLIK",
-        "player_code": "013369"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.3,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          6.0,
-          5.0,
-          4.0,
-          6.0
-        ],
-        "stat_key": "assistances",
-        "name": "JONES, CARLIK",
-        "player_code": "013369"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.5,
-        "n_games": 4,
-        "recent_values": [
-          17.0,
-          9.0,
-          11.0,
-          7.0
-        ],
-        "stat_key": "points",
-        "name": "JEKIRI, TONYE",
-        "player_code": "009733"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
         "projected": 4.4,
-        "n_games": 4,
+        "n_games": 5,
         "recent_values": [
-          6.0,
           4.0,
-          4.0,
-          5.0
+          2.0,
+          3.0,
+          5.0,
+          7.0
         ],
         "stat_key": "totalRebounds",
-        "name": "JEKIRI, TONYE",
-        "player_code": "009733"
+        "name": "JONES, CARLIK",
+        "player_code": "013369"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.5,
-        "n_games": 4,
+        "projected": 4.2,
+        "n_games": 5,
         "recent_values": [
-          2.0,
-          0.0,
-          0.0,
-          1.0
+          6.0,
+          5.0,
+          4.0,
+          6.0,
+          5.0
         ],
         "stat_key": "assistances",
-        "name": "JEKIRI, TONYE",
-        "player_code": "009733"
+        "name": "JONES, CARLIK",
+        "player_code": "013369"
       },
       {
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.8,
-        "n_games": 2,
+        "projected": 10.9,
+        "n_games": 3,
         "recent_values": [
           14.0,
-          8.0
+          8.0,
+          11.0
         ],
         "stat_key": "points",
         "name": "HAYES, KEVARRIUS",
@@ -10690,11 +6819,12 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 5.3,
-        "n_games": 2,
+        "projected": 4.3,
+        "n_games": 3,
         "recent_values": [
           5.0,
-          9.0
+          9.0,
+          1.0
         ],
         "stat_key": "totalRebounds",
         "name": "HAYES, KEVARRIUS",
@@ -10704,10 +6834,11 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.7,
-        "n_games": 2,
+        "projected": 1.4,
+        "n_games": 3,
         "recent_values": [
           1.0,
+          0.0,
           0.0
         ],
         "stat_key": "assistances",
@@ -10719,84 +6850,150 @@
         "dist": "normal",
         "std": 6.0,
         "projected": 10.4,
-        "n_games": 2,
+        "n_games": 5,
         "recent_values": [
-          14.0,
-          6.0
+          17.0,
+          9.0,
+          11.0,
+          7.0,
+          10.0
         ],
         "stat_key": "points",
-        "name": "STEVENS, LAMAR",
-        "player_code": "014009"
+        "name": "JEKIRI, TONYE",
+        "player_code": "009733"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 4.7,
-        "n_games": 2,
+        "projected": 4.5,
+        "n_games": 5,
         "recent_values": [
-          8.0,
-          4.0
+          6.0,
+          4.0,
+          4.0,
+          5.0,
+          5.0
         ],
         "stat_key": "totalRebounds",
-        "name": "STEVENS, LAMAR",
-        "player_code": "014009"
+        "name": "JEKIRI, TONYE",
+        "player_code": "009733"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 2.2,
-        "n_games": 2,
+        "projected": 1.4,
+        "n_games": 5,
         "recent_values": [
-          3.0,
+          2.0,
+          0.0,
+          0.0,
+          1.0,
           1.0
         ],
         "stat_key": "assistances",
-        "name": "STEVENS, LAMAR",
-        "player_code": "014009"
+        "name": "JEKIRI, TONYE",
+        "player_code": "009733"
       },
       {
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.3,
-        "n_games": 2,
+        "projected": 11.5,
+        "n_games": 4,
         "recent_values": [
-          16.0,
-          4.0
+          0.0,
+          18.0,
+          9.0,
+          16.0
         ],
         "stat_key": "points",
-        "name": "THOMPSON, ETHAN",
-        "player_code": "014742"
+        "name": "ALLMAN, KYLE",
+        "player_code": "011924"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.3,
-        "n_games": 2,
+        "projected": 3.4,
+        "n_games": 4,
         "recent_values": [
-          4.0,
-          1.0
+          0.0,
+          2.0,
+          3.0,
+          5.0
         ],
         "stat_key": "totalRebounds",
-        "name": "THOMPSON, ETHAN",
-        "player_code": "014742"
+        "name": "ALLMAN, KYLE",
+        "player_code": "011924"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 2.2,
-        "n_games": 2,
+        "projected": 3.2,
+        "n_games": 4,
         "recent_values": [
+          0.0,
           4.0,
-          0.0
+          3.0,
+          6.0
         ],
         "stat_key": "assistances",
-        "name": "THOMPSON, ETHAN",
-        "player_code": "014742"
+        "name": "ALLMAN, KYLE",
+        "player_code": "011924"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 8.7,
+        "n_games": 5,
+        "recent_values": [
+          9.0,
+          3.0,
+          12.0,
+          10.0,
+          4.0
+        ],
+        "stat_key": "points",
+        "name": "PAJOLA, ALESSANDRO",
+        "player_code": "006739"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.9,
+        "n_games": 5,
+        "recent_values": [
+          1.0,
+          4.0,
+          1.0,
+          3.0,
+          2.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "PAJOLA, ALESSANDRO",
+        "player_code": "006739"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.4,
+        "n_games": 5,
+        "recent_values": [
+          3.0,
+          3.0,
+          8.0,
+          2.0,
+          4.0
+        ],
+        "stat_key": "assistances",
+        "name": "PAJOLA, ALESSANDRO",
+        "player_code": "006739"
       }
     ],
     "away_props": [
@@ -10804,14 +7001,14 @@
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 15.0,
+        "projected": 13.4,
         "n_games": 5,
         "recent_values": [
-          20.0,
           24.0,
           15.0,
           21.0,
-          12.0
+          12.0,
+          10.0
         ],
         "stat_key": "points",
         "name": "ROBINSON, JUSTIN",
@@ -10824,11 +7021,11 @@
         "projected": 2.4,
         "n_games": 5,
         "recent_values": [
-          4.0,
           1.0,
           3.0,
           0.0,
-          1.0
+          1.0,
+          2.0
         ],
         "stat_key": "totalRebounds",
         "name": "ROBINSON, JUSTIN",
@@ -10838,133 +7035,82 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 4.2,
+        "projected": 3.5,
         "n_games": 5,
         "recent_values": [
-          6.0,
           1.0,
           7.0,
           9.0,
-          3.0
-        ],
-        "stat_key": "assistances",
-        "name": "ROBINSON, JUSTIN",
-        "player_code": "014008"
-      },
-      {
-        "label": "Points",
-        "dist": "normal",
-        "std": 6.0,
-        "projected": 10.7,
-        "n_games": 5,
-        "recent_values": [
-          22.0,
-          4.0,
-          8.0,
-          22.0,
-          2.0
-        ],
-        "stat_key": "points",
-        "name": "BRIZUELA, DARIO",
-        "player_code": "009992"
-      },
-      {
-        "label": "Rebounds",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.8,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          2.0,
-          6.0,
-          5.0,
-          3.0
-        ],
-        "stat_key": "totalRebounds",
-        "name": "BRIZUELA, DARIO",
-        "player_code": "009992"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.3,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
           3.0,
-          9.0,
-          4.0,
           2.0
         ],
         "stat_key": "assistances",
-        "name": "BRIZUELA, DARIO",
-        "player_code": "009992"
+        "name": "ROBINSON, JUSTIN",
+        "player_code": "014008"
       },
       {
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 10.0,
+        "projected": 11.2,
         "n_games": 5,
         "recent_values": [
+          5.0,
           11.0,
-          13.0,
-          7.0,
+          20.0,
           4.0,
-          13.0
+          14.0
         ],
         "stat_key": "points",
-        "name": "MARTIN, TYRESE",
-        "player_code": "015138"
+        "name": "PARRA, JOEL",
+        "player_code": "007464"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 4.6,
+        "projected": 3.7,
         "n_games": 5,
         "recent_values": [
-          6.0,
-          6.0,
           4.0,
-          6.0,
+          1.0,
+          7.0,
+          3.0,
+          3.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "PARRA, JOEL",
+        "player_code": "007464"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 2.3,
+        "n_games": 5,
+        "recent_values": [
+          2.0,
+          3.0,
+          1.0,
+          0.0,
           4.0
         ],
-        "stat_key": "totalRebounds",
-        "name": "MARTIN, TYRESE",
-        "player_code": "015138"
-      },
-      {
-        "label": "Assists",
-        "dist": "poisson",
-        "std": null,
-        "projected": 1.9,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          3.0,
-          2.0,
-          1.0,
-          1.0
-        ],
         "stat_key": "assistances",
-        "name": "MARTIN, TYRESE",
-        "player_code": "015138"
+        "name": "PARRA, JOEL",
+        "player_code": "007464"
       },
       {
         "label": "Points",
         "dist": "normal",
         "std": 6.0,
-        "projected": 9.6,
+        "projected": 10.3,
         "n_games": 5,
         "recent_values": [
-          0.0,
           7.0,
           17.0,
           11.0,
-          6.0
+          6.0,
+          10.0
         ],
         "stat_key": "points",
         "name": "BALCEROWSKI, OLEK",
@@ -10974,14 +7120,14 @@
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 2.8,
+        "projected": 3.4,
         "n_games": 5,
         "recent_values": [
-          1.0,
           4.0,
           6.0,
           1.0,
-          0.0
+          0.0,
+          5.0
         ],
         "stat_key": "totalRebounds",
         "name": "BALCEROWSKI, OLEK",
@@ -10991,18 +7137,69 @@
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.4,
+        "projected": 1.3,
         "n_games": 5,
         "recent_values": [
           0.0,
-          0.0,
           3.0,
           1.0,
+          0.0,
           0.0
         ],
         "stat_key": "assistances",
         "name": "BALCEROWSKI, OLEK",
         "player_code": "007553"
+      },
+      {
+        "label": "Points",
+        "dist": "normal",
+        "std": 6.0,
+        "projected": 10.6,
+        "n_games": 5,
+        "recent_values": [
+          4.0,
+          8.0,
+          22.0,
+          2.0,
+          13.0
+        ],
+        "stat_key": "points",
+        "name": "BRIZUELA, DARIO",
+        "player_code": "009992"
+      },
+      {
+        "label": "Rebounds",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.4,
+        "n_games": 5,
+        "recent_values": [
+          2.0,
+          6.0,
+          5.0,
+          3.0,
+          1.0
+        ],
+        "stat_key": "totalRebounds",
+        "name": "BRIZUELA, DARIO",
+        "player_code": "009992"
+      },
+      {
+        "label": "Assists",
+        "dist": "poisson",
+        "std": null,
+        "projected": 3.5,
+        "n_games": 5,
+        "recent_values": [
+          3.0,
+          9.0,
+          4.0,
+          2.0,
+          4.0
+        ],
+        "stat_key": "assistances",
+        "name": "BRIZUELA, DARIO",
+        "player_code": "009992"
       },
       {
         "label": "Points",
@@ -11011,54 +7208,54 @@
         "projected": 10.1,
         "n_games": 5,
         "recent_values": [
-          3.0,
-          9.0,
-          8.0,
-          3.0,
-          18.0
+          13.0,
+          7.0,
+          4.0,
+          13.0,
+          10.0
         ],
         "stat_key": "points",
-        "name": "UMUDE, STANLEY",
-        "player_code": "015139"
+        "name": "MARTIN, TYRESE",
+        "player_code": "015138"
       },
       {
         "label": "Rebounds",
         "dist": "poisson",
         "std": null,
-        "projected": 3.5,
+        "projected": 4.8,
         "n_games": 5,
         "recent_values": [
+          6.0,
           4.0,
-          5.0,
-          1.0,
-          0.0,
+          6.0,
+          4.0,
           6.0
         ],
         "stat_key": "totalRebounds",
-        "name": "UMUDE, STANLEY",
-        "player_code": "015139"
+        "name": "MARTIN, TYRESE",
+        "player_code": "015138"
       },
       {
         "label": "Assists",
         "dist": "poisson",
         "std": null,
-        "projected": 1.2,
+        "projected": 1.8,
         "n_games": 5,
         "recent_values": [
+          3.0,
           2.0,
           1.0,
-          0.0,
-          0.0,
-          0.0
+          1.0,
+          1.0
         ],
         "stat_key": "assistances",
-        "name": "UMUDE, STANLEY",
-        "player_code": "015139"
+        "name": "MARTIN, TYRESE",
+        "player_code": "015138"
       }
     ],
-    "exp_home": 84.7,
+    "exp_home": 85.8,
     "exp_away": 78.7,
-    "exp_total": 163.3,
+    "exp_total": 164.4,
     "total_std": 12.7
   }
 ]
