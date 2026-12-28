@@ -58849,9 +58849,10 @@
     "player_code": "009863",
     "stat_key": "points",
     "logged_at": "2026-10-26T13:46:05.968453+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 7.0,
+    "verified_at": "2026-12-28T17:25:34.102503+00:00"
   },
   {
     "id": "dce909734f3f9022",
@@ -58870,9 +58871,10 @@
     "player_code": "009863",
     "stat_key": "totalRebounds",
     "logged_at": "2026-10-26T13:46:05.968457+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4.0,
+    "verified_at": "2026-12-28T17:25:34.102528+00:00"
   },
   {
     "id": "9cd6ef3b55ad9745",
@@ -58891,9 +58893,10 @@
     "player_code": "009863",
     "stat_key": "assistances",
     "logged_at": "2026-10-26T13:46:05.968462+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3.0,
+    "verified_at": "2026-12-28T17:25:34.102535+00:00"
   },
   {
     "id": "15261e0e484c30eb",
@@ -58912,9 +58915,10 @@
     "player_code": "014168",
     "stat_key": "points",
     "logged_at": "2026-10-26T13:46:05.968466+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 6.0,
+    "verified_at": "2026-12-28T17:25:34.102542+00:00"
   },
   {
     "id": "3e20c94b81157f0a",
@@ -58933,9 +58937,10 @@
     "player_code": "014168",
     "stat_key": "totalRebounds",
     "logged_at": "2026-10-26T13:46:05.968471+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5.0,
+    "verified_at": "2026-12-28T17:25:34.102549+00:00"
   },
   {
     "id": "240e43156f73e96a",
@@ -58954,9 +58959,10 @@
     "player_code": "014124",
     "stat_key": "points",
     "logged_at": "2026-10-26T13:46:05.968477+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 16.0,
+    "verified_at": "2026-12-28T17:25:34.102555+00:00"
   },
   {
     "id": "ad488b0f8f0623c6",
@@ -58975,9 +58981,10 @@
     "player_code": "014124",
     "stat_key": "totalRebounds",
     "logged_at": "2026-10-26T13:46:05.968482+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5.0,
+    "verified_at": "2026-12-28T17:25:34.102561+00:00"
   },
   {
     "id": "533e9e14cc19dc87",
